@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:44:42.416Z",
+  "updatedAt": "2026-12-09T13:44:22.382Z",
   "health": [
     {
       "name": "DEX profiles",
@@ -43,457 +43,6 @@
     }
   ],
   "launches": [
-    {
-      "chain": "solana",
-      "address": "A6tuVRQaWWkXoPzE7SQry3YK995tJVt4NdgduQuBpump",
-      "name": "Coca-Cola created Santa Claus!",
-      "symbol": "",
-      "description": "Coca-Cola created Santa Claus!\n\nWe created $SANTA, paired with Coca-Cola!\n\nHold $SANTA and earn Coke rewards!",
-      "image": "bZlV_bwWt5tNP7So",
-      "url": "https://dexscreener.com/solana/a6tuvrqawwkxopze7sqry3yk995tjvt4ndgduqubpump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-28T17:43:08.369Z"
-    },
-    {
-      "chain": "solana",
-      "address": "GoAEnVJTYKe5amkcbnuNHWzxrKh3f5Kec9ZxSc82pump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "",
-      "url": "https://dexscreener.com/solana/goaenvjtyke5amkcbnunhwzxrkh3f5kec9zxsc82pump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "BxpmBqQNRYoJXoP6F9abvcLfp1fgYJzafsyDEFEppump",
-      "name": "GTA Bank is a Vice City-inspired Solana community project",
-      "symbol": "",
-      "description": "GTA Bank is a Vice City-inspired Solana community project. Verified creator-reward proceeds are intended to fund rules-based USDC holder rewards and GTA VI game-copy rounds. Eligibility and payouts depend on the published rules and funded pools.",
-      "image": "T64HaZpq8Ob9jFRq",
-      "url": "https://dexscreener.com/solana/bxpmbqqnryojxop6f9abvclfp1fgyjzafsydefeppump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "7bCiddGLe5aM8HE2pigT9jsqkmC1HSPxyXN6GkHEpump",
-      "name": "OFFICIALGTA brings Jason and Lucia together beside a monumental VI: two injured ",
-      "symbol": "",
-      "description": "OFFICIALGTA brings Jason and Lucia together beside a monumental VI: two injured action leads, one last escape through the neon waterfront. Explore the cinematic 3D world of $OGTA.",
-      "image": "XNJNJP5j1s-WmkYq",
-      "url": "https://dexscreener.com/solana/7bciddgle5am8he2pigt9jsqkmc1hspxyxn6gkhepump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-20T21:11:26.138Z"
-    },
-    {
-      "chain": "solana",
-      "address": "BVEaDToN2Ufn8m1Jnqy8rtwwCiiMC7JcFtvmKPxTpump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "bujJDGTzorw4JzMk",
-      "url": "https://dexscreener.com/solana/bveadton2ufn8m1jnqy8rtwwciimc7jcftvmkpxtpump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump",
-      "name": "The most anticipated game in history",
-      "symbol": "",
-      "description": "The most anticipated game in history. One cat. Nine lives. Zero concerns. $GATO",
-      "image": "-8CCNt5h1g4Fnvqj",
-      "url": "https://dexscreener.com/solana/hsprhxbrgivaqdrf3tnknuzztax9juspgmfdakk6pump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-23T13:39:00.689Z"
-    },
-    {
-      "chain": "solana",
-      "address": "fRxGeXTCXLPQyChrq5sanfUWAe2vseLBiGdDE7k4S1M",
-      "name": "The settlement layer for superintelligence",
-      "symbol": "",
-      "description": "The settlement layer for superintelligence.",
-      "image": "MOvES6lk4Q89-WJd",
-      "url": "https://dexscreener.com/solana/frxgextcxlpqychrq5sanfuwae2vselbigdde7k4s1m",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-20T13:10:59.690Z"
-    },
-    {
-      "chain": "solana",
-      "address": "8s65iEf6SQLbQcAxCsqWJenvAVsbrNiUUb9XgeHhpump",
-      "name": "GameStop",
-      "symbol": "",
-      "description": "GameStop",
-      "image": "qVRV6lP4mf61YtA7",
-      "url": "https://dexscreener.com/solana/8s65ief6sqlbqcaxcsqwjenvavsbrniuub9xgehhpump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "894dAQeZV1zSrveLtqnJUQXop453ZLuq8bzhd1VZpump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "84Q3e6sLvys0W6Yz",
-      "url": "https://dexscreener.com/solana/894daqezv1zsrveltqnjuqxop453zluq8bzhd1vzpump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "9msLfYfXBrSbrApCZAPuPMCNmPqNtEL1VPKh1AEYpump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "hLKn81ay_Y_rEcoE",
-      "url": "https://dexscreener.com/solana/9mslfyfxbrsbrapczapupmcnmpqntel1vpkh1aeypump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-27T18:11:40.349Z"
-    },
-    {
-      "chain": "solana",
-      "address": "6SAdBA7Gq4o3Ly2xBUhQWVLXPTUAmFZFVg1CXdmApump",
-      "name": "Gemini Neon is the new top AI model",
-      "symbol": "",
-      "description": "Gemini Neon is the new top AI model.\n\nAndy called it \"a dog in a world of cats.\"",
-      "image": "https://cdn.dexscreener.com/cms/images/qZZFP4xXzMWwaYRv?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/6sadba7gq4o3ly2xbuhqwvlxptuamfzfvg1cxdmapump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "GbLFA71YFKPgSeTVXnTPxaUq4zz4SvmmxS74yskJpump",
-      "name": "GTA 6 LARPing experience where you can decide to be a cuck or not",
-      "symbol": "",
-      "description": "GTA 6 LARPing experience where you can decide to be a cuck or not. We're creating an ecosystem based on the GTA 6 experience and building a community as we grow.",
-      "image": "https://cdn.dexscreener.com/cms/images/-IrUPyR8zrAtKneR?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/gblfa71yfkpgsetvxntpxauq4zz4svmmxs74yskjpump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL",
-      "name": "An independent Layer 1 where privacy is native to the protocol",
-      "symbol": "",
-      "description": "An independent Layer 1 where privacy is native to the protocol. Shielded balances, private payments, verified by every validator. Devnet live.",
-      "image": "https://cdn.dexscreener.com/cms/images/YtRAdKEkkLFZfaDw?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/uqlwvkwissnviuvby7oarmtzb5razyrdj79amqfrzol",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "robinhood",
-      "address": "0x0c07b00264a53C64321B60d349BC37b4eBecC658",
-      "name": "$WAR",
-      "symbol": "",
-      "description": "$WAR.E (Warren.E) is a political parody meme coin on Robinhood Chain. Its character, “The Regulator,” mashes up the West Coast cool of Warren G with crypto’s favorite Senate critic, then hangs a diamond BTC chain and a “REGULATE” ring on them. The lore follows the Warren.E saga: Letter Day, the 2-Cent Tax, and Gavel Watch, with each era riffing on crypto’s long-running fight with Washington. Holders are The Regulators, the community that turns every hearing, letter and headline into meme fuel. Fixed supply, Uniswap v3 liquidity, no promises, pure vibes. Independent parody. Not affiliated with Senator Elizabeth Warren, Warren G, the U.S. Senate or any public official. Not financial advice.",
-      "image": "U7TqlgvCn-eBLFpN",
-      "url": "https://dexscreener.com/robinhood/0x0c07b00264a53c64321b60d349bc37b4ebecc658",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-23T03:35:02.068Z"
-    },
-    {
-      "chain": "solana",
-      "address": "fDAeRE3bkFAK2KxK9btry4oDgU8NcxeWzW6n59mpump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/XgGDE5g_K8rQABMt?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/fdaere3bkfak2kxk9btry4odgu8ncxewzw6n59mpump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "7vopTwpLzPVCvQrkWB5trbh1qzzkASLaiMhaoS3jpump",
-      "name": "fck with my chrome",
-      "symbol": "",
-      "description": "fck with my chrome",
-      "image": "https://cdn.dexscreener.com/cms/images/EbaxGxXP4BaRe9aR?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/7voptwplzpvcvqrkwb5trbh1qzzkaslaimhaos3jpump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "Bg4Q8a2Nkxr8XcAs4dRkCqFXoEX6TCZxtaoYoDSypump",
-      "name": "NeonCrime",
-      "symbol": "",
-      "description": "NeonCrime",
-      "image": "https://cdn.dexscreener.com/cms/images/ltelpue6rCxdtUFZ?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/bg4q8a2nkxr8xcas4drkcqfxoex6tczxtaoyodsypump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "Csoj9XHJfBAxsKswqKKBENnGeoRDHtACfyYi7HmJpump",
-      "name": "In a realm of swords and magic, heroes battle, quest, and craft their way to glo",
-      "symbol": "",
-      "description": "In a realm of swords and magic, heroes battle, quest, and craft their way to glory. Forge your legend and earn on-chain rewards through fantasy RPG adventures. ⚔️",
-      "image": "https://cdn.dexscreener.com/cms/images/rXX6lYsF5LBp0ss_?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/csoj9xhjfbaxskswqkkbenngeordhtacfyyi7hmjpump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "robinhood",
-      "address": "0x7D578Ac588917519f339c70BDd991bf3Aa9c0620",
-      "name": "Compute is gas",
-      "symbol": "",
-      "description": "Compute is gas. The AI native L3.",
-      "image": "https://cdn.dexscreener.com/cms/images/VkSaPMgD-czsVFi5?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/robinhood/0x7d578ac588917519f339c70bdd991bf3aa9c0620",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "J4MWnwGM4dZJsVrdygJL4q6TPVvARwS4ffnCPCm9pump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/82yKEtgoUMNeE8D1?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/j4mwnwgm4dzjsvrdygjl4q6tpvvarws4ffncpcm9pump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "robinhood",
-      "address": "0xc90cc4e3278f833272b6F212724957Fc03b74359",
-      "name": "RUGGED",
-      "symbol": "",
-      "description": "RUGGED",
-      "image": "https://cdn.dexscreener.com/cms/images/RlD4WmSb_245gYRi?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/robinhood/0xc90cc4e3278f833272b6f212724957fc03b74359",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "98vd3CovpBmHJGN2z9SiZRxM8QBVcc9Gnvq1Rdjnpump",
-      "name": "Fionawifhat the hippo from the Cincinnati zoo that tragically died today due to ",
-      "symbol": "",
-      "description": "Fionawifhat the hippo from the Cincinnati zoo that tragically died today due to medical reasons.",
-      "image": "QIGyIZSnqxlS_Mvv",
-      "url": "https://dexscreener.com/solana/98vd3covpbmhjgn2z9sizrxm8qbvcc9gnvq1rdjnpump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-20T13:10:59.690Z"
-    },
-    {
-      "chain": "solana",
-      "address": "4GVb5dyYwsHxVqtW42EVFP6MbVg1FXctq4n9BymXpump",
-      "name": "Jason and Lucia die at the end of the game",
-      "symbol": "",
-      "description": "Jason and Lucia die at the end of the game. Bonnie and Clyde style.",
-      "image": "https://cdn.dexscreener.com/cms/images/TgGEtLqnnfMHGweS?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/4gvb5dyywshxvqtw42evfp6mbvg1fxctq4n9bymxpump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "GtGuiVyFuGGvDJbdS4tYRCqniB6is8tZiTN9Z7fSpump",
-      "name": "Viral polar bear passed away and there's a charity??",
-      "symbol": "",
-      "description": "Viral polar bear passed away and there's a charity??",
-      "image": "https://cdn.dexscreener.com/cms/images/_x_g4ptnsbiYzqrb?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/gtguivyfuggvdjbds4tyrcqnib6is8tzitn9z7fspump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "4ANQfbtge2kFnYup72LtbFLTWhPzvfaoTKt9qsYrpump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/TqV0I26KxIHCp3Vp?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/4anqfbtge2kfnyup72ltbfltwhpzvfaotkt9qsyrpump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "93oSAc16rd8vZVt9Wt6QWvAzHqWMAYUobqPYQMoGpump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/06eDbzsm9IysQqz3?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/93osac16rd8vzvt9wt6qwvazhqwmayuobqpyqmogpump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "2wkUu5fswNht6uPWuH6anyAFWtCNQ1iuPKgi3QMipump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/x9oIIl9MBD9hw2hK?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/2wkuu5fswnht6upwuh6anyafwtcnq1iupkgi3qmipump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "ethereum",
-      "address": "0x0bdFFd98BbFcAc809e25E255B117A88f6b1db5bD",
-      "name": "$FIONA , a crypto meme dedicated to Fiona the most famous hippo and ambassador o",
-      "symbol": "",
-      "description": "$FIONA , a crypto meme dedicated to Fiona the most famous hippo and ambassador of her species.",
-      "image": "https://cdn.dexscreener.com/cms/images/fZXjArySAsOisMoF?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/ethereum/0x0bdffd98bbfcac809e25e255b117a88f6b1db5bd",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "FoVdh9nrKp2D35bBU2jS3TML4vQWMGk16HTYxoUA6zKv",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/kcIK0irGHCu3wu0V?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/fovdh9nrkp2d35bbu2js3tml4vqwmgk16htyxoua6zkv",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "DCPm44cT9i39HjR13QHYgxkR7wEx9TDeniGuayB5pump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/yCbJRBfrnL2Qg4fx?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/dcpm44ct9i39hjr13qhygxkr7wex9tdeniguayb5pump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "CSTnN7ybTpj6MT8izw6uW8zUW95EaQo4YWATb9rJpump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/ByEs5brB2l5zSF6G?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/cstnn7ybtpj6mt8izw6uw8zuw95eaqo4ywatb9rjpump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "FyCaKh6wXuot5NmqQMt5oBrSHh3wFk14w5M9dHQDpump",
-      "name": "Liquid gold with attitude",
-      "symbol": "",
-      "description": "Liquid gold with attitude.",
-      "image": "https://cdn.dexscreener.com/cms/images/8ANt-MMeqmtZcsl7?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/fycakh6wxuot5nmqqmt5obrshh3wfk14w5m9dhqdpump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "ELbCDkRuUTuzPCR6CarMVtR1CYh71AzGhuZTBPePpump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/guMo_nF59nftccGN?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/elbcdkruutuzpcr6carmvtr1cyh71azghuztbpeppump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "robinhood",
-      "address": "0xb01fa4e96b0353e4667dbe70fe2b62648933c232",
-      "name": "Launch tokens with an X reply, earn creator fees, and build onchain communities ",
-      "symbol": "",
-      "description": "Launch tokens with an X reply, earn creator fees, and build onchain communities around your ideas.",
-      "image": "https://cdn.dexscreener.com/cms/images/9A8-CdCoBMHXIgJZ?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/robinhood/0xb01fa4e96b0353e4667dbe70fe2b62648933c232",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "J368btynAg5qCa414hj9WriSmRwp6H2sgWzXoRt3pump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/MeClIdu0x6Ogz9Kt?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/j368btynag5qca414hj9wrismrwp6h2sgwzxort3pump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "BLdC7hwRijHudKYDmtEkx1SHUdBWm8XbjBCSvwa6pump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/t-8wYPfyak2dmQND?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/bldc7hwrijhudkydmtekx1shudbwm8xbjbcsvwa6pump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "robinhood",
-      "address": "0x549BfdCf781e614cD1a31682889Fd44C3baE0fa7",
-      "name": "AI",
-      "symbol": "",
-      "description": "AI\n\nApple Inu",
-      "image": "https://cdn.dexscreener.com/cms/images/JcgaG8Qq-EmQBpPq?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/robinhood/0x549bfdcf781e614cd1a31682889fd44c3bae0fa7",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "7xumDqxh6AfkPov41c2R6SdCiPrZdWJJTsbogiSepump",
-      "name": "Leonida's favourite cartoon crew on WEAZEL TV",
-      "symbol": "",
-      "description": "Leonida's favourite cartoon crew on WEAZEL TV.",
-      "image": "puzoCdQlxZ0VWnbw",
-      "url": "https://dexscreener.com/solana/7xumdqxh6afkpov41c2r6sdciprzdwjjtsbogisepump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-20T13:10:59.690Z"
-    },
-    {
-      "chain": "solana",
-      "address": "B2vDZ2h1EKgzKBNZCWsr6iLwwoqUPu9CEoRKaGPEpump",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "https://cdn.dexscreener.com/cms/images/XRXy2UJCmFQ1V0lr?width=64&height=64&fit=crop&quality=95&format=auto",
-      "url": "https://dexscreener.com/solana/b2vdz2h1ekgzkbnzcwsr6ilwwoqupu9ceorkagpepump",
-      "source": "DEX profiles",
-      "seenAt": "2026-11-20T04:14:27.599Z"
-    },
-    {
-      "chain": "solana",
-      "address": "EWsRdmJB4q6xDiWUFD2Q6ZLbSb5VwUVixxcsRSQFn3LP",
-      "name": "Unknown",
-      "symbol": "",
-      "description": "",
-      "image": "",
-      "url": "https://dexscreener.com/solana/ewsrdmjb4q6xdiwufd2q6zlbsb5vwuvixxcsrsqfn3lp",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-20T13:10:59.690Z"
-    },
-    {
-      "chain": "solana",
-      "address": "DeXXt9HopHa28msm4iATCvrQBer1FScmkpnt73Dgpump",
-      "name": "GAY THEFT AUTO",
-      "symbol": "",
-      "description": "GAY THEFT AUTO",
-      "image": "MiZ7iqHtg9E9VJzI",
-      "url": "https://dexscreener.com/solana/dexxt9hopha28msm4iatcvrqber1fscmkpnt73dgpump",
-      "source": "DEX boosts",
-      "seenAt": "2026-11-20T21:11:26.138Z"
-    },
     {
       "chain": "solana",
       "address": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump",
@@ -19142,7 +18691,7 @@
       "image": "TkyqW8wxZWihXyZ4",
       "url": "https://dexscreener.com/solana/e25hs13q4vnntgepp8wddzqblpu6hbueqmnstjbepump",
       "source": "DEX boosts",
-      "seenAt": "2026-12-06T22:57:04.415Z"
+      "seenAt": "2026-12-09T13:44:10.284Z"
     },
     {
       "chain": "base",
@@ -20658,7 +20207,7 @@
       "image": "QhJl5F8egoHgNqSX",
       "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
       "source": "DEX boosts",
-      "seenAt": "2026-12-08T15:54:57.166Z"
+      "seenAt": "2026-12-09T13:44:10.284Z"
     },
     {
       "chain": "solana",
@@ -21362,7 +20911,7 @@
       "image": "tPRp2-va3bG4j_uj",
       "url": "https://dexscreener.com/solana/gld4el1xa9afscbaicys2ej2t3bjhsyanfgydxyipump",
       "source": "DEX boosts",
-      "seenAt": "2026-12-09T01:44:30.344Z"
+      "seenAt": "2026-12-09T13:44:10.284Z"
     },
     {
       "chain": "elysium",
@@ -21417,7 +20966,7 @@
       "image": "",
       "url": "https://dexscreener.com/solana/meszkdpumf5mvnhnk66htz2j8a5dauxbubq31awpump",
       "source": "DEX boosts",
-      "seenAt": "2026-12-09T01:44:30.344Z"
+      "seenAt": "2026-12-09T13:44:10.284Z"
     },
     {
       "chain": "solana",
@@ -21965,6 +21514,456 @@
       "source": "Pump.fun via PumpPortal",
       "seenAt": "2026-12-09T01:44:38.499Z",
       "url": "https://pump.fun/coin/FAjpDjQYGGpAEa4cTxo5udxReAiaC39rY9nrQnfvpump"
+    },
+    {
+      "chain": "solana",
+      "address": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump",
+      "name": "GIWAdex — DEX markets, made calm",
+      "symbol": "",
+      "description": "GIWAdex — DEX markets, made calm.",
+      "image": "https://cdn.dexscreener.com/cms/images/hKZIE-J52yVfyv3x?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/fzzj9iv7qp2x4nycce3or8ay4zzqdrsj6oyzarrjpump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "9LNvYtVDauQyy9sCkWRHc51FJ7FVp4kHt7wCiQbVpump",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "https://cdn.dexscreener.com/cms/images/FH8Ok_KdM4ITXnGu?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/9lnvytvdauqyy9sckwrhc51fj7fvp4kht7wciqbvpump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "AxbgktWAFvRw61CZbBtsaazEw8WSYC2UZLJdYVWZviVZ",
+      "name": "Qroot ($QROOT)",
+      "symbol": "",
+      "description": "Qroot ($QROOT). BIP-360 proposes Pay to Merkle Root for Bitcoin: keys stay hidden behind a root until they sign. Qroot brings that idea to Solana today. Scan any BTC address for quantum exposure, launch coins signed by one time hash based keys, and verify any of them in your browser.",
+      "image": "https://cdn.dexscreener.com/cms/images/MTchIGKZWPcMUzgw?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/axbgktwafvrw61czbbtsaazew8wsyc2uzljdyvwzvivz",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "2UtVPeBPYWgb8Z2A1CyAwK8J6NbJBFgoNe2oeTi8BWeY",
+      "name": "I'm Kosmo the Corgi",
+      "symbol": "",
+      "description": "I'm Kosmo the Corgi. I trade and I bork.\n\nMy mission is to send a corgi to Mars.\n\nMemeStock paired with SPCXx.",
+      "image": "https://cdn.dexscreener.com/cms/images/jTjrROyYEEbM3TQ5?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/2utvpebpywgb8z2a1cyawk8j6nbjbfgone2oeti8bwey",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "robinhood",
+      "address": "0xCA149b8Bd575D8db5df6af8E170e0faBFC1b8385",
+      "name": "JOSE",
+      "symbol": "",
+      "description": "JOSE\n\nThe Hero Father",
+      "image": "https://cdn.dexscreener.com/cms/images/a1RTpXLJk4ZwRZuW?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/robinhood/0xca149b8bd575d8db5df6af8e170e0fabfc1b8385",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "BFKxiK5axsxDihb1KpuLY7Gd6FM1bXynK8TRoqPThQV5",
+      "name": "ROB RUN is a brutal crime sandbox featuring thousands of players",
+      "symbol": "",
+      "description": "ROB RUN is a brutal crime sandbox featuring thousands of players. Rise above everyone through the grit, the grime, and the struggle. Break free and take yourself from squalor by any means, now going viral for it's game features rising to the top of the ranks in early access",
+      "image": "https://cdn.dexscreener.com/cms/images/qe_dg-1TvVyvZb2K?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/bfkxik5axsxdihb1kpuly7gd6fm1bxynk8troqpthqv5",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump",
+      "name": "A calm little rat who takes life at his own pace",
+      "symbol": "",
+      "description": "A calm little rat who takes life at his own pace.",
+      "image": "https://cdn.dexscreener.com/cms/images/ms03vIR-0uGV1m1T?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/4jarxq5j3tmkmmyaepqdbndfdzzfhe15kkorwdd4pump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "https://cdn.dexscreener.com/cms/images/AE-a5vaat01BcZbN?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/bpogkrkffmwiog33h74xxz4e1gu5cqkocvadndotebjy",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "robinhood",
+      "address": "0xa3A03241B1a373905C863371BdD63e0c7a68dA72",
+      "name": "Trust must evolve",
+      "symbol": "",
+      "description": "Trust must evolve. Building the post-quantum service layer for Robinhood Chain.",
+      "image": "https://cdn.dexscreener.com/cms/images/UHKjGSGUO0I_mZ_j?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/robinhood/0xa3a03241b1a373905c863371bdd63e0c7a68da72",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump",
+      "name": "updog",
+      "symbol": "",
+      "description": "updog",
+      "image": "https://cdn.dexscreener.com/cms/images/F90YUGbmKc8WjSl6?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/7fprwpyb86s2yphoewky6dpmv5nnycdrxfpkkz8rpump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "ethereum",
+      "address": "0x0697c6FAC064e38AaeFf0AE4A569DA48Cf39638d",
+      "name": "Satoshi's Vision: A Peer-to-Peer Homage",
+      "symbol": "",
+      "description": "Satoshi's Vision: A Peer-to-Peer Homage\nAnonymous\na meme coin and an experiment, in tribute to Satoshi Nakamoto.",
+      "image": "https://cdn.dexscreener.com/cms/images/o8YqkfAhOg_fapjx?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/ethereum/0x0697c6fac064e38aaeff0ae4a569da48cf39638d",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "bsc",
+      "address": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "https://cdn.dexscreener.com/cms/images/hCFqdMIpd1Fkkt8Q?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/bsc/0x69c98386f337109d5e3afc734a8c07c4251f6666",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx",
+      "name": "Balognese Cabanese",
+      "symbol": "",
+      "description": "Balognese Cabanese",
+      "image": "https://cdn.dexscreener.com/cms/images/a2dV3UtTRgp-oEL3?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/bzmegzf4jmhx2ym3epmuagbae8mfwrvkajbqnjq8yhkx",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "k1u9673fBAApT846fwXgy83ZzQfDV8iv8SJNws9pump",
+      "name": "Before $BUDDY was a token, he was already part of Bitcoin history",
+      "symbol": "",
+      "description": "Before $BUDDY was a token, he was already part of Bitcoin history.\n\nIn 2013, rescued dog Buddy needed lifesaving heart surgery, leading his owner to ask the early Bitcoin community: “Buddy wants his Bitcoins.”\n\nOn May 9, 2014, Buddy became the first known dog inscribed on Bitcoin.\n\nBLOCK #299,825 \n“Buddy is the best dog in the world.”",
+      "image": "y6BkLqQ4Gb60sunJ",
+      "url": "https://dexscreener.com/solana/k1u9673fbaapt846fwxgy83zzqfdv8iv8sjnws9pump",
+      "source": "DEX boosts",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "BeFh3eFuBZDLy3CWfHSQV4hCngqUuzMWYtg91eHbpump",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "https://cdn.dexscreener.com/cms/images/RPJSdg0FxM2KI1Vq?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/befh3efubzdly3cwfhsqv4hcngquuzmwytg91ehbpump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "https://cdn.dexscreener.com/cms/images/ldHJlGqhjVUi3pIJ?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/nhnrqxypyqb5djrkgv9e3rkgqugz2ww1iqm3tkmafdj",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "elysium",
+      "address": "0xD672360C887783C748f4AAC6E960C1149E67eBD4",
+      "name": "Private AI on Elysium, chat, scan wallet exposure, send and swap privately",
+      "symbol": "",
+      "description": "Private AI on Elysium, chat, scan wallet exposure, send and swap privately.",
+      "image": "https://cdn.dexscreener.com/cms/images/2tCg0pPyZEz-jSOk?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/elysium/0xd672360c887783c748f4aac6e960c1149e67ebd4",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "BXYhLw466Ugpcm1348spAWYevZ6GtnisBZwTQd5Mpump",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "https://cdn.dexscreener.com/cms/images/mxxbIsrgRYpaio5T?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/bxyhlw466ugpcm1348spawyevz6gtnisbzwtqd5mpump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "DyiNyKdkaNR5zzC6bXXX9sSep2RUpn3cuCojCPJJYGtX",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "https://cdn.dexscreener.com/cms/images/1S3Zd_rzVka-Nxrk?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/dyinykdkanr5zzc6bxxx9ssep2rupn3cucojcpjjygtx",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "BZAsMJ7aTdzihNTGkkWRm2Bg96kNfC2mLTCEEVaZpump",
+      "name": "Claude discovered a planet",
+      "symbol": "",
+      "description": "Claude discovered a planet",
+      "image": "https://cdn.dexscreener.com/cms/images/yxhoL3Dp4cL2FhYc?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/bzasmj7atdzihntgkkwrm2bg96knfc2mltceevazpump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "bsc",
+      "address": "0x4bc7B705eda92c61e161e0B42650E33579De7777",
+      "name": "Merry Christmas",
+      "symbol": "",
+      "description": "Merry Christmas",
+      "image": "https://cdn.dexscreener.com/cms/images/H9yyoVIKaM946oPK?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/bsc/0x4bc7b705eda92c61e161e0b42650e33579de7777",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "HJiP9BKJzZEeseqv8ZqaapeA7cCikK2nfKB5J7Bkpump",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "https://cdn.dexscreener.com/cms/images/j4eV7LofsCmvxKBu?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/hjip9bkjzzeeseqv8zqaapea7ccikk2nfkb5j7bkpump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "bsc",
+      "address": "0xfb637553b4Bd25632D58f45553b8cCe4D2D37777",
+      "name": "CZ’s favorite meme of all time",
+      "symbol": "",
+      "description": "CZ’s favorite meme of all time.",
+      "image": "https://cdn.dexscreener.com/cms/images/XXNBAzOAz7eDYdeu?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/bsc/0xfb637553b4bd25632d58f45553b8cce4d2d37777",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+      "name": "A tiny paw",
+      "symbol": "",
+      "description": "A tiny paw. A very big surprise.\nOne fluffy kitten. One watchful mama. And a brave little pounce that makes the whole room feel bigger.",
+      "image": "https://cdn.dexscreener.com/cms/images/3FhuijjF8caU1RET?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/yvfuzg14s8rnd9rkxjfvhfskhnd9fsfqzstewxypump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "base",
+      "address": "0x64049eD0b53D05a80f9EA85a0b558DF2476Aba5e",
+      "name": "THE TRENCHES ARE COOKED",
+      "symbol": "",
+      "description": "THE TRENCHES ARE COOKED\n\nmy wife left me\nmy kids don’t call me dad anymore\nmy base bags are SCORCHED\nWORSE runner conditions than a Siberian Marathon\nholders got BUTTERFINGERS\ndevs eat first EVERY. SINGLE. TIME.\nSO MANY SNIPERS i thought this was a COD map\nevery good ticker has 40 clones by lunch\ni’m tired\nwe’ve been farmed long enough\nmy soil (portfolio) is spent\nit’s over\nwe’re going lower\nthere is no floor\ndown 90%, so far\nit’s rotted out\nnothing but hellfire below for my bags\ni’m sleeping on cardboard\nlarp devs have rinsed me of my wealth\ni have $1 left\n$1 and a dream\na dream of turning things around for all of us\na dream of a launchpad that breaths life into the base trenches\na dream of memes that pay their holders\na dream of us all standing together at the base of mount fuji vibin\nbasking in each other’s prosperity",
+      "image": "https://cdn.dexscreener.com/cms/images/TW_giRLzZr1KpWD9?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/base/0x64049ed0b53d05a80f9ea85a0b558df2476aba5e",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "bsc",
+      "address": "0xdCCb9b4BF0e847b36Dc3c082E6CfaF0e05999935",
+      "name": "@LIANG",
+      "symbol": "",
+      "description": "@LIANG",
+      "image": "https://cdn.dexscreener.com/cms/images/80D-IUbp-M2n6zzD?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/bsc/0xdccb9b4bf0e847b36dc3c082e6cfaf0e05999935",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "6dJxCtHbx4DTugdypTBuQL6V4PH4empDy1gjUqkxpump",
+      "name": "pigonterminal",
+      "symbol": "",
+      "description": "pigonterminal",
+      "image": "https://cdn.dexscreener.com/cms/images/SYI2xgWP2r-V4EZB?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/6djxcthbx4dtugdyptbuql6v4ph4empdy1gjuqkxpump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "6X9xUnoEvMrSPGhCXdrQC52WkBmg5QK9bQ1cx5PApump",
+      "name": "THE MOST VIRAL TREND ON X - WITH DOGS!!!",
+      "symbol": "",
+      "description": "THE MOST VIRAL TREND ON X - WITH DOGS!!!\n\nthere' a new giga trend on X, people are posting cursed dogs with the hash dogtwt.\n\nthere are so many posts already, and hundreds of cursed dogs.\n\nfunny and viral af. its blowing up like crazy + normies love it\n\ninfinite dog memes = runner",
+      "image": "https://cdn.dexscreener.com/cms/images/EYYeA7iZeHEVP3L2?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/6x9xunoevmrspghcxdrqc52wkbmg5qk9bq1cx5papump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "9tQhGnTxS6yHYZFPEAX2XzXNmgUSKRA5NJuUUp6Kpump",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "https://cdn.dexscreener.com/cms/images/KmDFkPy7uo6aQdPn?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/solana/9tqhgntxs6yhyzfpeax2xzxnmguskra5njuuup6kpump",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "elysium",
+      "address": "0x6fd654EAc2A2E41fF6616820b55A66287f25adbf",
+      "name": "The infrastructure layer for AI agent swarms on Elysium",
+      "symbol": "",
+      "description": "The infrastructure layer for AI agent swarms on Elysium. One shared state, hard limits, a kill switch",
+      "image": "https://cdn.dexscreener.com/cms/images/evu80Wil20cTxCn8?width=64&height=64&fit=crop&quality=95&format=auto",
+      "url": "https://dexscreener.com/elysium/0x6fd654eac2a2e41ff6616820b55a66287f25adbf",
+      "source": "DEX profiles",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "Q2rNk07yhwKPO_8c",
+      "url": "https://dexscreener.com/solana/h649hrtwulgwh68bzeq8ezqburvdloix8ckrcv3pump",
+      "source": "DEX boosts",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM",
+      "name": "chomik here, chomik everywhere",
+      "symbol": "",
+      "description": "chomik here, chomik everywhere",
+      "image": "haMRc1AghRdlgrw5",
+      "url": "https://dexscreener.com/solana/engayhhahjgpz4mqbndqtvrnhjjf1uoembpevbvfjdlm",
+      "source": "DEX boosts",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "C5rESMoTgMwPyzyWMaaMyvX41h9FADR7w3fhTn76pump",
+      "name": "## Chill Whale ($PINK) – Making a Splash on Solana",
+      "symbol": "",
+      "description": "## Chill Whale ($PINK) – Making a Splash on Solana\n\nRelax and make waves with Chill Whale, the charity-focused memecoin on Solana where good vibes meet real impact. 🌊\n\n**No Stress, Just Results:**\n\n* **100% Transparent, Community-Driven:** Your voice shapes the future of Chill Whale. 🤝\n* **Charity at the Core:** A portion of transaction fees dives directly into nominated charities, supporting impactful causes chosen by *you*. 🐋❤️\n* **Built for Growth:** We are focused on long-term sustainability and building a thriving ecosystem around $PINK. 📈\n* **0% Buy or Sell Tax** Keep more of your hard-earned tokens! 🆓\n\n**The Pink Pod: Your Utility Haven:**\n\nHold $PINK to unlock exclusive access to the Pink Pod, a premium on-chain tool and community hub currently in development. Get ready for:\n\n* **Deep Market Analytics:** Make informed decisions with advanced charts and data. 📊\n* **Real-Time Whale Tracking:** Stay ahead of the curve with insights into large wallet activity. 🐳✨\n* **Portfolio Management:** Easily track and manage your holdings within one intuitive interface. 💼\n* **Community Research:** Leverage collective knowledge to discover potential gems. 🧠💎\n\n**More Than Just a Memecoin:**\n\nChill Whale is more than just another token. It's about bringing together like-minded individuals to make a difference while enjoying the ride.\n\n**Let's Build Together:**\n\nJoin the pod! Learn more, engage with the community, and help shape our mission by connecting with us on our social channels.",
+      "image": "UNn3MREm_TaiK1jT",
+      "url": "https://dexscreener.com/solana/c5resmotgmwpyzywmaamyvx41h9fadr7w3fhtn76pump",
+      "source": "DEX boosts",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "Sd8VAMu90HRxV_O-",
+      "url": "https://dexscreener.com/solana/6e3jfy7g8qsw6qsnuxmpx6wqj2egkam9zynetiuwwave",
+      "source": "DEX boosts",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "name": "Someone asked AI to build a game the entire crypto space would love",
+      "symbol": "",
+      "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. 🪙 Built & controlled by Agentic AI.",
+      "image": "2bajn2a05AdQGV-4",
+      "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
+      "source": "DEX boosts",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+      "name": "$UNRUG",
+      "symbol": "",
+      "description": "$UNRUG\n\nHOLD. BURN. EARN SOL.\n\nFirst meme to pay holders in SOL.\nNo sellers. No snipers. Dev sniped the first block.\n\nTIERS\n\nDiamond - FULL\n40M+ | 5 Wallets | 4% SOL\n\nLegacy Gold - OPEN\n20M | 10 Wallets | 2% SOL\n\nLegacy Silver - OPEN\n10M | 10 Wallets | 1% SOL\n\nPaid monthly in SOL. 0 sells.\n\nDIAMOND WALLETS\n\n1. 5r9YtLo8mdB18d7EetHhTnCF4T391KHifnbe1pynhCK6\n2. BtMWg19aupDTjPCjkh8Ye3V6RkgxPX4iuJvGjdx94RrD\n3. BQJ8U2bWuXpJ8afP1h2duKuUZSBWUSLaAitu6dWSZRNH\n4. 2Ybeb5QiRqjU9uZB8yobxQYb47jTRcmh6BH6aCNj6aZA\n5. ABmv2NK2gg8Rf5dLoSyUhrEEdyBBUFRq4UJWfmx7SyUH\n\nBURNS\n\nDec 9 - 8M\nDec 16 - 4M\nDec 23 - 4M\nDec 30 - 4M\nDec 31 - 120M Mega Burn\n\nDecember Total: 140M\n\nDev burns 80% over 10 years.\nDividends start Feb 1, 2027.\nAirdrop Jan 30, 2027.\n\nCA: 6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+      "image": "F2CAQLHOaTJvZCLu",
+      "url": "https://dexscreener.com/solana/6tydp7sbmdcxc2wbbhhbwhop4x76ydwbwu4pypvdpump",
+      "source": "DEX boosts",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump",
+      "name": "Platform Predition Market with AI",
+      "symbol": "",
+      "description": "Platform Predition Market with AI",
+      "image": "M1ecpBcFfHzlGe1c",
+      "url": "https://dexscreener.com/solana/9fqpy62e1hqsqdvxxnx4dhtqers27ngrvxsjvzhtpump",
+      "source": "DEX boosts",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump",
+      "name": "a coin specifically for retail, not for insiders and kols",
+      "symbol": "",
+      "description": "a coin specifically for retail, not for insiders and kols",
+      "image": "i8A46O7G4qaox2XN",
+      "url": "https://dexscreener.com/solana/28zaknxa9lsk5jxi4zrns4qdnofb5rvrnqeeb7ujpump",
+      "source": "DEX boosts",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "9XsWwrZxk6TrQdDjt7L6YDdQVWNoHnT7qTW3f7bmpump",
+      "name": "Unknown",
+      "symbol": "",
+      "description": "",
+      "image": "",
+      "url": "https://dexscreener.com/solana/9xswwrzxk6trqddjt7l6yddqvwnohnt7qtw3f7bmpump",
+      "source": "DEX boosts",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "robinhood",
+      "address": "0x9FaE5C14252275BEA63CB5bCaAc9793cd87C1E18",
+      "name": "I'm Clawde, half cat, half genius",
+      "symbol": "",
+      "description": "I'm Clawde, half cat, half genius. Unfortunately, all my holders are human\n\n$CLAWDE paired with $ANT\nLaunched on LONG",
+      "image": "8z1uvIaITjWXEdhC",
+      "url": "https://dexscreener.com/robinhood/0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
+      "source": "DEX boosts",
+      "seenAt": "2026-12-09T13:44:10.284Z"
+    },
+    {
+      "chain": "solana",
+      "address": "HB9UDfrqwb5s8RVw2p6MGWmXKhTT6E38TYz6xc1Zes3A",
+      "name": "Tax Elon",
+      "symbol": "MAMDANI",
+      "description": "",
+      "source": "Pump.fun via PumpPortal",
+      "seenAt": "2026-12-09T13:44:18.534Z",
+      "url": "https://pump.fun/coin/HB9UDfrqwb5s8RVw2p6MGWmXKhTT6E38TYz6xc1Zes3A"
     }
   ],
   "candidates": [
@@ -25550,35 +25549,24 @@
   "narratives": [
     {
       "keyword": "unknown",
-      "launchCount": 21,
-      "burst15m": 21,
+      "launchCount": 14,
+      "burst15m": 14,
       "baselinePreviousHour": 0,
       "lift15m": null,
       "heatScore": 100,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
         "chain": "solana",
-        "address": "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump",
+        "address": "GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump",
         "name": "Unknown",
         "symbol": "",
         "description": "",
-        "image": "",
-        "url": "https://dexscreener.com/solana/h6kccxnyas4yhfwmf2trkhb68bsy2zvwzcaeapbgpump",
+        "image": "tPRp2-va3bG4j_uj",
+        "url": "https://dexscreener.com/solana/gld4el1xa9afscbaicys2ej2t3bjhsyanfgydxyipump",
         "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
-        {
-          "chain": "solana",
-          "address": "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "",
-          "url": "https://dexscreener.com/solana/h6kccxnyas4yhfwmf2trkhb68bsy2zvwzcaeapbgpump",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
         {
           "chain": "solana",
           "address": "GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump",
@@ -25588,7 +25576,7 @@
           "image": "tPRp2-va3bG4j_uj",
           "url": "https://dexscreener.com/solana/gld4el1xa9afscbaicys2ej2t3bjhsyanfgydxyipump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
           "chain": "solana",
@@ -25599,205 +25587,139 @@
           "image": "",
           "url": "https://dexscreener.com/solana/meszkdpumf5mvnhnk66htz2j8a5dauxbubq31awpump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
           "chain": "solana",
-          "address": "9UQJh68FYFAdXgUQYZQXjdk7WrPdDMZY7zH9gG9ZywV6",
+          "address": "9LNvYtVDauQyy9sCkWRHc51FJ7FVp4kHt7wCiQbVpump",
+          "name": "Unknown",
+          "symbol": "",
+          "description": "",
+          "image": "https://cdn.dexscreener.com/cms/images/FH8Ok_KdM4ITXnGu?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/9lnvytvdauqyy9sckwrhc51fj7fvp4kht7wciqbvpump",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy",
+          "name": "Unknown",
+          "symbol": "",
+          "description": "",
+          "image": "https://cdn.dexscreener.com/cms/images/AE-a5vaat01BcZbN?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/bpogkrkffmwiog33h74xxz4e1gu5cqkocvadndotebjy",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "bsc",
+          "address": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
+          "name": "Unknown",
+          "symbol": "",
+          "description": "",
+          "image": "https://cdn.dexscreener.com/cms/images/hCFqdMIpd1Fkkt8Q?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/bsc/0x69c98386f337109d5e3afc734a8c07c4251f6666",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "BeFh3eFuBZDLy3CWfHSQV4hCngqUuzMWYtg91eHbpump",
+          "name": "Unknown",
+          "symbol": "",
+          "description": "",
+          "image": "https://cdn.dexscreener.com/cms/images/RPJSdg0FxM2KI1Vq?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/befh3efubzdly3cwfhsqv4hcngquuzmwytg91ehbpump",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ",
+          "name": "Unknown",
+          "symbol": "",
+          "description": "",
+          "image": "https://cdn.dexscreener.com/cms/images/ldHJlGqhjVUi3pIJ?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/nhnrqxypyqb5djrkgv9e3rkgqugz2ww1iqm3tkmafdj",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "BXYhLw466Ugpcm1348spAWYevZ6GtnisBZwTQd5Mpump",
+          "name": "Unknown",
+          "symbol": "",
+          "description": "",
+          "image": "https://cdn.dexscreener.com/cms/images/mxxbIsrgRYpaio5T?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/bxyhlw466ugpcm1348spawyevz6gtnisbzwtqd5mpump",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "DyiNyKdkaNR5zzC6bXXX9sSep2RUpn3cuCojCPJJYGtX",
+          "name": "Unknown",
+          "symbol": "",
+          "description": "",
+          "image": "https://cdn.dexscreener.com/cms/images/1S3Zd_rzVka-Nxrk?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/dyinykdkanr5zzc6bxxx9ssep2rupn3cucojcpjjygtx",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "HJiP9BKJzZEeseqv8ZqaapeA7cCikK2nfKB5J7Bkpump",
+          "name": "Unknown",
+          "symbol": "",
+          "description": "",
+          "image": "https://cdn.dexscreener.com/cms/images/j4eV7LofsCmvxKBu?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/hjip9bkjzzeeseqv8zqaapea7ccikk2nfkb5j7bkpump",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "9tQhGnTxS6yHYZFPEAX2XzXNmgUSKRA5NJuUUp6Kpump",
+          "name": "Unknown",
+          "symbol": "",
+          "description": "",
+          "image": "https://cdn.dexscreener.com/cms/images/KmDFkPy7uo6aQdPn?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/9tqhgntxs6yhyzfpeax2xzxnmguskra5njuuup6kpump",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+          "name": "Unknown",
+          "symbol": "",
+          "description": "",
+          "image": "Q2rNk07yhwKPO_8c",
+          "url": "https://dexscreener.com/solana/h649hrtwulgwh68bzeq8ezqburvdloix8ckrcv3pump",
+          "source": "DEX boosts",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE",
+          "name": "Unknown",
+          "symbol": "",
+          "description": "",
+          "image": "Sd8VAMu90HRxV_O-",
+          "url": "https://dexscreener.com/solana/6e3jfy7g8qsw6qsnuxmpx6wqj2egkam9zynetiuwwave",
+          "source": "DEX boosts",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "9XsWwrZxk6TrQdDjt7L6YDdQVWNoHnT7qTW3f7bmpump",
           "name": "Unknown",
           "symbol": "",
           "description": "",
           "image": "",
-          "url": "https://dexscreener.com/solana/9uqjh68fyfadxguqyzqxjdk7wrpddmzy7zh9gg9zywv6",
+          "url": "https://dexscreener.com/solana/9xswwrzxk6trqddjt7l6yddqvwnohnt7qtw3f7bmpump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "7mpx3SGhvj3SpJzjM7dE3TkY6YT9JRzYYhC5L4THpump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "https://cdn.dexscreener.com/cms/images/edqAK30Ef4-H680O?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/7mpx3sghvj3spjzjm7de3tky6yt9jrzyyhc5l4thpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "FzSxyXnvYBSNTeAwM4AXAH7Co49HhwZy9kzXFKcxpump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "https://cdn.dexscreener.com/cms/images/oGGgCm1GEcto3YEA?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/fzsxyxnvybsnteawm4axah7co49hhwzy9kzxfkcxpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "GnBDsNRJVHUmNP5A7HJqyFLy3pHs9X4QLYyyDmu3pump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "https://cdn.dexscreener.com/cms/images/DWkcO7H0xb4pw_0x?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/gnbdsnrjvhumnp5a7hjqyfly3phs9x4qlyyydmu3pump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "96CuR87SUd3WNbXfKxRMoFUpMjcT682Ymte8EF1Qpump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "https://cdn.dexscreener.com/cms/images/uifcDRbBDRS25sMY?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/96cur87sud3wnbxfkxrmofupmjct682ymte8ef1qpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "6YWpnNHNRLrNHAq1eFcTHga3hhvYo4UkeJ24uzF9pump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "https://cdn.dexscreener.com/cms/images/UDleCbDyC4oiSoNN?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/6ywpnnhnrlrnhaq1efcthga3hhvyo4ukej24uzf9pump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "k74T3B5nPzvBhsAeoXpEdUSP1ecMxcsYBeihMzWdUn9",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "https://cdn.dexscreener.com/cms/images/nImvlGBmqtvAcWWV?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/k74t3b5npzvbhsaeoxpedusp1ecmxcsybeihmzwdun9",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "GkUiDPJKU7pdBR7CDCqWiv868Ed7AxdnCXpG8ahhpump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "https://cdn.dexscreener.com/cms/images/YEOz5yTdsb0Y9alZ?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/gkuidpjku7pdbr7cdcqwiv868ed7axdncxpg8ahhpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "DsKYXzGrt38R3wS5N17qZJLdBZgn99TSi8FdMLJapump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "https://cdn.dexscreener.com/cms/images/GpGFc8tAt2TIW228?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/dskyxzgrt38r3ws5n17qzjldbzgn99tsi8fdmljapump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "elysium",
-          "address": "0xab6d399E758C612e2AaEB870B648d52D1B0fAbE4",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "https://cdn.dexscreener.com/cms/images/sLT5kCio4hii8buG?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/elysium/0xab6d399e758c612e2aaeb870b648d52d1b0fabe4",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "https://cdn.dexscreener.com/cms/images/BO49TlEEsv524pi4?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/agp5nrzer3hvkq2ztfd2hwwmr7h8tjrwk4zet2jmpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "https://cdn.dexscreener.com/cms/images/9cmnoIaTCxD4ETOF?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/7ek4wvcmmr5prhfcsndb7uxzsefkl8yf48grrvcupump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "DYCb8ZXzTntichsHsZ9XrqCgGC9KmEFTrmFsTjrypump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "",
-          "url": "https://dexscreener.com/solana/dycb8zxztntichshsz9xrqcggc9kmeftrmfstjrypump",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "-P31L_WQBD0PyVqQ",
-          "url": "https://dexscreener.com/solana/9djms1xrzffgybbzanbkhtfhemjtmat9ddq2n4rzpump",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "igsAm5EIO4mMjPtT",
-          "url": "https://dexscreener.com/solana/grapsjgp5gx9ynihrwlrw29qh1klkdld58ugqrribags",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "5N5FqbHubQojvAK61ajYoUF6HSriVMGgPKjPwZvGxuoj",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "",
-          "url": "https://dexscreener.com/solana/5n5fqbhubqojvak61ajyouf6hsrivmggpkjpwzvgxuoj",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "28ceqC68btcFALAf7vM1kK3ewbxVx9SGaEzXx7odpump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "",
-          "url": "https://dexscreener.com/solana/28ceqc68btcfalaf7vm1kk3ewbxvx9sgaezxx7odpump",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "2gB5n39powjEfqoPQw6U6bhavJ5Lk8jANvghCuwtpump",
-          "name": "Unknown",
-          "symbol": "",
-          "description": "",
-          "image": "",
-          "url": "https://dexscreener.com/solana/2gb5n39powjefqopqw6u6bhavj5lk8janvghcuwtpump",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [
@@ -25811,185 +25733,84 @@
       "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
     },
     {
-      "keyword": "you",
-      "launchCount": 4,
-      "burst15m": 4,
+      "keyword": "all",
+      "launchCount": 3,
+      "burst15m": 3,
       "baselinePreviousHour": 0,
       "lift15m": null,
-      "heatScore": 75,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "heatScore": 60,
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
         "chain": "solana",
-        "address": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
-        "name": "If you not ballhog then die",
+        "address": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
+        "name": "Starting today through December 25th, we will run campaigns 24/7 with livestream",
         "symbol": "",
-        "description": "If you not ballhog then die.",
-        "image": "2Lbl6wCHKSoExJg7",
-        "url": "https://dexscreener.com/solana/3fwp9a3qxu5kkcsgpnazezmj7ze99w15nktbist8pump",
+        "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA within a timeframe will go to buying one (expensive) gift for a lucky user holding at least $20 of the coin\n\nWinners will be chosen at 1am and 1pm EST",
+        "image": "QhJl5F8egoHgNqSX",
+        "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
         "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
           "chain": "solana",
-          "address": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
-          "name": "If you not ballhog then die",
+          "address": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
+          "name": "Starting today through December 25th, we will run campaigns 24/7 with livestream",
           "symbol": "",
-          "description": "If you not ballhog then die.",
-          "image": "2Lbl6wCHKSoExJg7",
-          "url": "https://dexscreener.com/solana/3fwp9a3qxu5kkcsgpnazezmj7ze99w15nktbist8pump",
+          "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA within a timeframe will go to buying one (expensive) gift for a lucky user holding at least $20 of the coin\n\nWinners will be chosen at 1am and 1pm EST",
+          "image": "QhJl5F8egoHgNqSX",
+          "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
-          "chain": "solana",
-          "address": "Ht4pgij1phv6uzNPTCdvncd7DC9oZQhmBLgPS7Lpump",
-          "name": "butt inu turned around so you could see the chart from behind",
+          "chain": "bsc",
+          "address": "0xfb637553b4Bd25632D58f45553b8cCe4D2D37777",
+          "name": "CZ’s favorite meme of all time",
           "symbol": "",
-          "description": "butt inu turned around so you could see the chart from behind. it looks thicc.",
-          "image": "https://cdn.dexscreener.com/cms/images/lmHUzFGj3QfB4jcf?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/ht4pgij1phv6uznptcdvncd7dc9ozqhmblgps7lpump",
+          "description": "CZ’s favorite meme of all time.",
+          "image": "https://cdn.dexscreener.com/cms/images/XXNBAzOAz7eDYdeu?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/bsc/0xfb637553b4bd25632d58f45553b8cce4d2d37777",
           "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
-        {
-          "chain": "solana",
-          "address": "7xLJKG4af4PhXat2KRok1DP4xvvFL2vn5VrnLouEcTbV",
-          "name": "Real returns for tokenized stock liquidity on Solana",
-          "symbol": "",
-          "description": "Real returns for tokenized stock liquidity on Solana. Every pool measured against holding, every transaction rehearsed before you sign. Built on @MeteoraAG.",
-          "image": "https://cdn.dexscreener.com/cms/images/C_dwKH0V2erHb7mk?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/7xljkg4af4phxat2krok1dp4xvvfl2vn5vrnlouectbv",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "elysium",
-          "address": "0x2457377E5B5791794228d8F0AFDa5338f06FAcad",
-          "name": "Trade perps like you don't exist",
-          "symbol": "",
-          "description": "Trade perps like you don't exist. Fresh wallet per position. No history. No trail. No you",
-          "image": "https://cdn.dexscreener.com/cms/images/7RYn3wkxdgmF3VoI?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/elysium/0x2457377e5b5791794228d8f0afda5338f06facad",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [
-        {
-          "title": "RIP Cybertruck. You Were Unloved, Unwanted, and Utterly Absurd",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-08T01:56:43.520Z"
-        },
-        {
-          "title": "Struggling to spell ‘male chauvinist pig’? Apple’s grey list means your iPhone won’t help you... There are more than 100,000 words and phrases that the tech giant has restricted its predictive text from completing",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-07T08:00:33.539Z"
-        },
-        {
-          "title": "Microsoft patent describes paying you to train AI on your idle GPU",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-10T19:19:54.812Z"
-        },
-        {
-          "title": "‘Prove you are not a robot’: how the Captcha scam captures your computer",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-16T08:02:04.042Z"
-        }
-      ],
-      "confidence": "medium",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
-      "keyword": "every",
-      "launchCount": 4,
-      "burst15m": 4,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 75,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "robinhood",
-        "address": "0x8850bf76DbECCA26dBf08C5Ba7D6A3AC5CbA0094",
-        "name": "JUKI opens an agent skill pack and runs every skill's code past what the manifes",
-        "symbol": "",
-        "description": "JUKI opens an agent skill pack and runs every skill's code past what the manifest declared. Capabilities the code reaches for but never declared get flagged, with the file and line as evidence, and it checks the bag for secrets leaving the box in a URL, header, or body. You declared read-only. Let's check the bag.",
-        "image": "OYscb9oS8uYlaB0Y",
-        "url": "https://dexscreener.com/robinhood/0x8850bf76dbecca26dbf08c5ba7d6a3ac5cba0094",
-        "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
         {
           "chain": "robinhood",
-          "address": "0x8850bf76DbECCA26dBf08C5Ba7D6A3AC5CbA0094",
-          "name": "JUKI opens an agent skill pack and runs every skill's code past what the manifes",
+          "address": "0x9FaE5C14252275BEA63CB5bCaAc9793cd87C1E18",
+          "name": "I'm Clawde, half cat, half genius",
           "symbol": "",
-          "description": "JUKI opens an agent skill pack and runs every skill's code past what the manifest declared. Capabilities the code reaches for but never declared get flagged, with the file and line as evidence, and it checks the bag for secrets leaving the box in a URL, header, or body. You declared read-only. Let's check the bag.",
-          "image": "OYscb9oS8uYlaB0Y",
-          "url": "https://dexscreener.com/robinhood/0x8850bf76dbecca26dbf08c5ba7d6a3ac5cba0094",
+          "description": "I'm Clawde, half cat, half genius. Unfortunately, all my holders are human\n\n$CLAWDE paired with $ANT\nLaunched on LONG",
+          "image": "8z1uvIaITjWXEdhC",
+          "url": "https://dexscreener.com/robinhood/0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "ethereum",
-          "address": "0x1927edF17F02DE880dBC8A9ec7a7b4be4A656704",
-          "name": "River is building a home for on-chain games and AI agents, starting with no-limi",
-          "symbol": "",
-          "description": "River is building a home for on-chain games and AI agents, starting with no-limit Hold’em. Every fee it earns, from poker rake and table fees to the store, Arena listings and the 2% token tax, flows into one treasury that buys RIVER back on Uniswap. Every buyback is on-chain for anyone to check.",
-          "image": "https://cdn.dexscreener.com/cms/images/YgTGXxcsEwx3epwW?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/ethereum/0x1927edf17f02de880dbc8a9ec7a7b4be4a656704",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "7xLJKG4af4PhXat2KRok1DP4xvvFL2vn5VrnLouEcTbV",
-          "name": "Real returns for tokenized stock liquidity on Solana",
-          "symbol": "",
-          "description": "Real returns for tokenized stock liquidity on Solana. Every pool measured against holding, every transaction rehearsed before you sign. Built on @MeteoraAG.",
-          "image": "https://cdn.dexscreener.com/cms/images/C_dwKH0V2erHb7mk?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/7xljkg4af4phxat2krok1dp4xvvfl2vn5vrnlouectbv",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
-          "name": "SHIPORDIE is the token for Mike’s Ship or Die challenge: 30 days, one build vide",
-          "symbol": "",
-          "description": "SHIPORDIE is the token for Mike’s Ship or Die challenge: 30 days, one build video every day, and at least three products launched publicly on Solana.",
-          "image": "KMcyKttzqcr6gh-4",
-          "url": "https://dexscreener.com/solana/ammyox1olhutnhggv9a4mw8nyym9dkd3pbw5iefapump",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [
         {
-          "title": "Every Windows 11 app should kill Electron, and Discord just showed why: no “Starting” screen and 70% less RAM, even with two accounts signed in",
+          "title": "Rockstar confirms GTA 6 targets 30 FPS on all platforms, with PS5 Pro-exclusive ray-tracing | Rockstar also says GTA 6 will play best on PS5",
           "source": "Reddit technology RSS",
-          "seenAt": "2026-11-07T14:51:34.803Z"
+          "seenAt": "2026-11-11T21:32:57.813Z"
         },
         {
-          "title": "Developer creates script to email Sam Altman about his unused RAM every day",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-09T11:20:13.508Z"
-        },
-        {
-          "title": "Free open-source GPU task manager reveals exactly what's eating your VRAM — Microsoft VP's new GPU Taskman tool reveals every process using your GPU, how much memory each uses, and breaks down AI and LLM workloads",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-08T19:59:59.174Z"
-        },
-        {
-          "title": "AMD admits GPU driver bug is writing data continuously, wearing out SSDs — Radeon owner claims External Events Utility used up 1% of SSD health every month for over a year, company promises a fix soon",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-10T11:52:38.112Z"
-        },
-        {
-          "title": "A network crash grounded every flight in the US, only the third time in history",
+          "title": "FAA issues nationwide ground stop for all flights",
           "source": "Reddit technology RSS",
           "seenAt": "2026-11-14T22:49:07.956Z"
+        },
+        {
+          "title": "Windows 0-day dropped by disgruntled researcher: “SignDrop” exploit lets local users gain all-powerful System rights",
+          "source": "Reddit technology RSS",
+          "seenAt": "2026-11-14T13:25:49.997Z"
+        },
+        {
+          "title": "Donald Trump breaks silence on nationwide grounding of all flights, blames Biden",
+          "source": "Reddit technology RSS",
+          "seenAt": "2026-11-16T18:24:42.129Z"
+        },
+        {
+          "title": "Deal or Decoy? Amazon’s Deceptive Discounts | Nearly 1 in 3 of more than 350 products Amazon advertised as deals during recent Black Friday and Cyber Monday sales provided no savings at all",
+          "source": "Reddit technology RSS",
+          "seenAt": "2026-11-17T10:33:38.564Z"
         }
       ],
       "confidence": "medium",
@@ -25997,67 +25818,56 @@
     },
     {
       "keyword": "one",
-      "launchCount": 4,
-      "burst15m": 4,
+      "launchCount": 3,
+      "burst15m": 3,
       "baselinePreviousHour": 0,
       "lift15m": null,
-      "heatScore": 75,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "heatScore": 60,
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
         "chain": "solana",
-        "address": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF",
-        "name": "One mission, enter Uranus",
+        "address": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
+        "name": "Starting today through December 25th, we will run campaigns 24/7 with livestream",
         "symbol": "",
-        "description": "One mission, enter Uranus.",
-        "image": "7SdZ9OI9dAouhlfs",
-        "url": "https://dexscreener.com/solana/h23jnbnuqta89icum8dbu7m6lywmj6xqoseqqywhjxqf",
+        "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA within a timeframe will go to buying one (expensive) gift for a lucky user holding at least $20 of the coin\n\nWinners will be chosen at 1am and 1pm EST",
+        "image": "QhJl5F8egoHgNqSX",
+        "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
         "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
           "chain": "solana",
-          "address": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF",
-          "name": "One mission, enter Uranus",
+          "address": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
+          "name": "Starting today through December 25th, we will run campaigns 24/7 with livestream",
           "symbol": "",
-          "description": "One mission, enter Uranus.",
-          "image": "7SdZ9OI9dAouhlfs",
-          "url": "https://dexscreener.com/solana/h23jnbnuqta89icum8dbu7m6lywmj6xqoseqqywhjxqf",
+          "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA within a timeframe will go to buying one (expensive) gift for a lucky user holding at least $20 of the coin\n\nWinners will be chosen at 1am and 1pm EST",
+          "image": "QhJl5F8egoHgNqSX",
+          "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
           "chain": "solana",
-          "address": "4Af7NdNnJpb5zV872gJUiEx1wMYZk93fh5nFCymFpump",
-          "name": "OTC on X",
+          "address": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+          "name": "A tiny paw",
           "symbol": "",
-          "description": "OTC on X. Sell to one account, to anyone, or by auction",
-          "image": "https://cdn.dexscreener.com/cms/images/XXRAJNagpImc0_Vx?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/4af7ndnnjpb5zv872gjuiex1wmyzk93fh5nfcymfpump",
+          "description": "A tiny paw. A very big surprise.\nOne fluffy kitten. One watchful mama. And a brave little pounce that makes the whole room feel bigger.",
+          "image": "https://cdn.dexscreener.com/cms/images/3FhuijjF8caU1RET?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/yvfuzg14s8rnd9rkxjfvhfskhnd9fsfqzstewxypump",
           "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
-          "chain": "ethereum",
-          "address": "0xFb65d6B38222f5cFd9F6804CDA92cc6c836823c2",
-          "name": "Two prisoners",
+          "chain": "elysium",
+          "address": "0x6fd654EAc2A2E41fF6616820b55A66287f25adbf",
+          "name": "The infrastructure layer for AI agent swarms on Elysium",
           "symbol": "",
-          "description": "Two prisoners. Eight numbers. One obvious answer.\n\nThe 2014 oracle is back.",
-          "image": "https://cdn.dexscreener.com/cms/images/Ru5nJ4MZ53yx9ZHR?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/ethereum/0xfb65d6b38222f5cfd9f6804cda92cc6c836823c2",
+          "description": "The infrastructure layer for AI agent swarms on Elysium. One shared state, hard limits, a kill switch",
+          "image": "https://cdn.dexscreener.com/cms/images/evu80Wil20cTxCn8?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/elysium/0x6fd654eac2a2e41ff6616820b55a66287f25adbf",
           "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
-          "name": "SHIPORDIE is the token for Mike’s Ship or Die challenge: 30 days, one build vide",
-          "symbol": "",
-          "description": "SHIPORDIE is the token for Mike’s Ship or Die challenge: 30 days, one build video every day, and at least three products launched publicly on Solana.",
-          "image": "KMcyKttzqcr6gh-4",
-          "url": "https://dexscreener.com/solana/ammyox1olhutnhggv9a4mw8nyym9dkd3pbw5iefapump",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [
@@ -26091,57 +25901,141 @@
       "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
     },
     {
-      "keyword": "community",
+      "keyword": "are",
+      "launchCount": 3,
+      "burst15m": 3,
+      "baselinePreviousHour": 0,
+      "lift15m": null,
+      "heatScore": 60,
+      "firstSeen": "2026-12-09T13:44:10.284Z",
+      "leader": {
+        "chain": "base",
+        "address": "0x64049eD0b53D05a80f9EA85a0b558DF2476Aba5e",
+        "name": "THE TRENCHES ARE COOKED",
+        "symbol": "",
+        "description": "THE TRENCHES ARE COOKED\n\nmy wife left me\nmy kids don’t call me dad anymore\nmy base bags are SCORCHED\nWORSE runner conditions than a Siberian Marathon\nholders got BUTTERFINGERS\ndevs eat first EVERY. SINGLE. TIME.\nSO MANY SNIPERS i thought this was a COD map\nevery good ticker has 40 clones by lunch\ni’m tired\nwe’ve been farmed long enough\nmy soil (portfolio) is spent\nit’s over\nwe’re going lower\nthere is no floor\ndown 90%, so far\nit’s rotted out\nnothing but hellfire below for my bags\ni’m sleeping on cardboard\nlarp devs have rinsed me of my wealth\ni have $1 left\n$1 and a dream\na dream of turning things around for all of us\na dream of a launchpad that breaths life into the base trenches\na dream of memes that pay their holders\na dream of us all standing together at the base of mount fuji vibin\nbasking in each other’s prosperity",
+        "image": "https://cdn.dexscreener.com/cms/images/TW_giRLzZr1KpWD9?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/base/0x64049ed0b53d05a80f9ea85a0b558df2476aba5e",
+        "source": "DEX profiles",
+        "seenAt": "2026-12-09T13:44:10.284Z"
+      },
+      "tokens": [
+        {
+          "chain": "base",
+          "address": "0x64049eD0b53D05a80f9EA85a0b558DF2476Aba5e",
+          "name": "THE TRENCHES ARE COOKED",
+          "symbol": "",
+          "description": "THE TRENCHES ARE COOKED\n\nmy wife left me\nmy kids don’t call me dad anymore\nmy base bags are SCORCHED\nWORSE runner conditions than a Siberian Marathon\nholders got BUTTERFINGERS\ndevs eat first EVERY. SINGLE. TIME.\nSO MANY SNIPERS i thought this was a COD map\nevery good ticker has 40 clones by lunch\ni’m tired\nwe’ve been farmed long enough\nmy soil (portfolio) is spent\nit’s over\nwe’re going lower\nthere is no floor\ndown 90%, so far\nit’s rotted out\nnothing but hellfire below for my bags\ni’m sleeping on cardboard\nlarp devs have rinsed me of my wealth\ni have $1 left\n$1 and a dream\na dream of turning things around for all of us\na dream of a launchpad that breaths life into the base trenches\na dream of memes that pay their holders\na dream of us all standing together at the base of mount fuji vibin\nbasking in each other’s prosperity",
+          "image": "https://cdn.dexscreener.com/cms/images/TW_giRLzZr1KpWD9?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/base/0x64049ed0b53d05a80f9ea85a0b558df2476aba5e",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "6X9xUnoEvMrSPGhCXdrQC52WkBmg5QK9bQ1cx5PApump",
+          "name": "THE MOST VIRAL TREND ON X - WITH DOGS!!!",
+          "symbol": "",
+          "description": "THE MOST VIRAL TREND ON X - WITH DOGS!!!\n\nthere' a new giga trend on X, people are posting cursed dogs with the hash dogtwt.\n\nthere are so many posts already, and hundreds of cursed dogs.\n\nfunny and viral af. its blowing up like crazy + normies love it\n\ninfinite dog memes = runner",
+          "image": "https://cdn.dexscreener.com/cms/images/EYYeA7iZeHEVP3L2?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/6x9xunoevmrspghcxdrqc52wkbmg5qk9bq1cx5papump",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "robinhood",
+          "address": "0x9FaE5C14252275BEA63CB5bCaAc9793cd87C1E18",
+          "name": "I'm Clawde, half cat, half genius",
+          "symbol": "",
+          "description": "I'm Clawde, half cat, half genius. Unfortunately, all my holders are human\n\n$CLAWDE paired with $ANT\nLaunched on LONG",
+          "image": "8z1uvIaITjWXEdhC",
+          "url": "https://dexscreener.com/robinhood/0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
+          "source": "DEX boosts",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        }
+      ],
+      "catalysts": [
+        {
+          "title": "‘Prove you are not a robot’: how the Captcha scam captures your computer",
+          "source": "Reddit technology RSS",
+          "seenAt": "2026-11-16T08:02:04.042Z"
+        },
+        {
+          "title": "Elderly people are buying Teslas for the 'full self-driving.' This is a problem",
+          "source": "Reddit technology RSS",
+          "seenAt": "2026-11-17T10:33:38.564Z"
+        },
+        {
+          "title": "US data centers are burning through as much electricity as entire states",
+          "source": "Reddit technology RSS",
+          "seenAt": "2026-11-17T10:33:38.564Z"
+        },
+        {
+          "title": "Tech leaders are convinced that Jensen Huang’s exit was a plot against him",
+          "source": "Reddit technology RSS",
+          "seenAt": "2026-11-17T10:33:38.564Z"
+        },
+        {
+          "title": "Customers at some of the nation's largest banks are reporting difficulty accessing accounts online",
+          "source": "Reddit technology RSS",
+          "seenAt": "2026-11-17T10:33:38.564Z"
+        }
+      ],
+      "confidence": "medium",
+      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
+    },
+    {
+      "keyword": "meme",
       "launchCount": 3,
       "burst15m": 3,
       "baselinePreviousHour": 0,
       "lift15m": null,
       "heatScore": 45,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
-        "chain": "solana",
-        "address": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
-        "name": "Wizardcat Cto! Abandoned by dev held together by the community and magic 🪄 join",
+        "chain": "ethereum",
+        "address": "0x0697c6FAC064e38AaeFf0AE4A569DA48Cf39638d",
+        "name": "Satoshi's Vision: A Peer-to-Peer Homage",
         "symbol": "",
-        "description": "Wizardcat Cto! Abandoned by dev held together by the community and magic 🪄 join us on this magical journey 🪄🪄",
-        "image": "W1Zpa3SXwiSAyF9M",
-        "url": "https://dexscreener.com/solana/6w3h5nezuluptbcmrhrfmidpcz4qubmzpbkeamzypump",
-        "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "description": "Satoshi's Vision: A Peer-to-Peer Homage\nAnonymous\na meme coin and an experiment, in tribute to Satoshi Nakamoto.",
+        "image": "https://cdn.dexscreener.com/cms/images/o8YqkfAhOg_fapjx?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/ethereum/0x0697c6fac064e38aaeff0ae4a569da48cf39638d",
+        "source": "DEX profiles",
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
-          "chain": "solana",
-          "address": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
-          "name": "Wizardcat Cto! Abandoned by dev held together by the community and magic 🪄 join",
+          "chain": "ethereum",
+          "address": "0x0697c6FAC064e38AaeFf0AE4A569DA48Cf39638d",
+          "name": "Satoshi's Vision: A Peer-to-Peer Homage",
           "symbol": "",
-          "description": "Wizardcat Cto! Abandoned by dev held together by the community and magic 🪄 join us on this magical journey 🪄🪄",
-          "image": "W1Zpa3SXwiSAyF9M",
-          "url": "https://dexscreener.com/solana/6w3h5nezuluptbcmrhrfmidpcz4qubmzpbkeamzypump",
+          "description": "Satoshi's Vision: A Peer-to-Peer Homage\nAnonymous\na meme coin and an experiment, in tribute to Satoshi Nakamoto.",
+          "image": "https://cdn.dexscreener.com/cms/images/o8YqkfAhOg_fapjx?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/ethereum/0x0697c6fac064e38aaeff0ae4a569da48cf39638d",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "bsc",
+          "address": "0xfb637553b4Bd25632D58f45553b8cCe4D2D37777",
+          "name": "CZ’s favorite meme of all time",
+          "symbol": "",
+          "description": "CZ’s favorite meme of all time.",
+          "image": "https://cdn.dexscreener.com/cms/images/XXNBAzOAz7eDYdeu?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/bsc/0xfb637553b4bd25632d58f45553b8cce4d2d37777",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+          "name": "$UNRUG",
+          "symbol": "",
+          "description": "$UNRUG\n\nHOLD. BURN. EARN SOL.\n\nFirst meme to pay holders in SOL.\nNo sellers. No snipers. Dev sniped the first block.\n\nTIERS\n\nDiamond - FULL\n40M+ | 5 Wallets | 4% SOL\n\nLegacy Gold - OPEN\n20M | 10 Wallets | 2% SOL\n\nLegacy Silver - OPEN\n10M | 10 Wallets | 1% SOL\n\nPaid monthly in SOL. 0 sells.\n\nDIAMOND WALLETS\n\n1. 5r9YtLo8mdB18d7EetHhTnCF4T391KHifnbe1pynhCK6\n2. BtMWg19aupDTjPCjkh8Ye3V6RkgxPX4iuJvGjdx94RrD\n3. BQJ8U2bWuXpJ8afP1h2duKuUZSBWUSLaAitu6dWSZRNH\n4. 2Ybeb5QiRqjU9uZB8yobxQYb47jTRcmh6BH6aCNj6aZA\n5. ABmv2NK2gg8Rf5dLoSyUhrEEdyBBUFRq4UJWfmx7SyUH\n\nBURNS\n\nDec 9 - 8M\nDec 16 - 4M\nDec 23 - 4M\nDec 30 - 4M\nDec 31 - 120M Mega Burn\n\nDecember Total: 140M\n\nDev burns 80% over 10 years.\nDividends start Feb 1, 2027.\nAirdrop Jan 30, 2027.\n\nCA: 6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+          "image": "F2CAQLHOaTJvZCLu",
+          "url": "https://dexscreener.com/solana/6tydp7sbmdcxc2wbbhhbwhop4x76ydwbwu4pypvdpump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "PSV8WftgqPZ46Unj6sCedztnAv5t39bhhFmehchpq4c",
-          "name": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where m",
-          "symbol": "",
-          "description": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where messages are locked on your phone and pass through three community-run relays. Nobody in between can read them. No phone number, email, wallet or data needed to chat.",
-          "image": "https://cdn.dexscreener.com/cms/images/h7RVqhxCmqviLp80?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/psv8wftgqpz46unj6scedztnav5t39bhhfmehchpq4c",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
-          "name": "Big energy",
-          "symbol": "",
-          "description": "Big energy. Red, white, and blue. Meet AMEP — and join The American Party community.",
-          "image": "https://cdn.dexscreener.com/cms/images/qY8Yu2-QC2ffUwg-?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/geyjehrhqcvxu1qpoa4tvpe1nacghq5obk4tfmucpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [],
@@ -26149,63 +26043,63 @@
       "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
     },
     {
-      "keyword": "people",
+      "keyword": "must",
       "launchCount": 2,
       "burst15m": 2,
       "baselinePreviousHour": 0,
       "lift15m": null,
       "heatScore": 45,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
         "chain": "solana",
-        "address": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump",
-        "name": "Lucy is an AI-powered assistant designed to help people with physical disabiliti",
+        "address": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
+        "name": "ascend or descend",
         "symbol": "",
-        "description": "Lucy is an AI-powered assistant designed to help people with physical disabilities control their computers through voice commands. The $LUCY token is designed to provide access to AI computing power and support software development, with the long-term goal of integrating with brain-computer interface technologies such as Neuralink.",
-        "image": "ex0ZgOYmaZj32DUK",
-        "url": "https://dexscreener.com/solana/j3ygucjn813ywecer9fnkzhy8ylstfhitmn8cbagpump",
+        "description": "ascend or descend. You must decide.",
+        "image": "TkyqW8wxZWihXyZ4",
+        "url": "https://dexscreener.com/solana/e25hs13q4vnntgepp8wddzqblpu6hbueqmnstjbepump",
         "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
           "chain": "solana",
-          "address": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump",
-          "name": "Lucy is an AI-powered assistant designed to help people with physical disabiliti",
+          "address": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
+          "name": "ascend or descend",
           "symbol": "",
-          "description": "Lucy is an AI-powered assistant designed to help people with physical disabilities control their computers through voice commands. The $LUCY token is designed to provide access to AI computing power and support software development, with the long-term goal of integrating with brain-computer interface technologies such as Neuralink.",
-          "image": "ex0ZgOYmaZj32DUK",
-          "url": "https://dexscreener.com/solana/j3ygucjn813ywecer9fnkzhy8ylstfhitmn8cbagpump",
+          "description": "ascend or descend. You must decide.",
+          "image": "TkyqW8wxZWihXyZ4",
+          "url": "https://dexscreener.com/solana/e25hs13q4vnntgepp8wddzqblpu6hbueqmnstjbepump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
-          "chain": "solana",
-          "address": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
-          "name": "$LC is the token at the centre of Degensafe",
+          "chain": "robinhood",
+          "address": "0xa3A03241B1a373905C863371BdD63e0c7a68dA72",
+          "name": "Trust must evolve",
           "symbol": "",
-          "description": "$LC is the token at the centre of Degensafe.\n\nLaunch on Fairflow, where supply unlocks as people buy. Find trends with TRENDZ. Stake $LC, with staking built to share platform revenue.\n\nTime to redefine the space: app.degensafe.fun\n",
-          "image": "PXC1NYwJ4ZADLzhv",
-          "url": "https://dexscreener.com/solana/43yakhc3tcsutgsxnxfgw8ukl8vkulufa4m6bninpump",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "description": "Trust must evolve. Building the post-quantum service layer for Robinhood Chain.",
+          "image": "https://cdn.dexscreener.com/cms/images/UHKjGSGUO0I_mZ_j?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/robinhood/0xa3a03241b1a373905c863371bdd63e0c7a68da72",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [
         {
-          "title": "Microsoft files patent for AI that can alter what people say during live broadcasts",
+          "title": "Sam Altman faces fierce backlash after saying society must accept 'Bad Things' for AI progress",
           "source": "Reddit technology RSS",
-          "seenAt": "2026-11-06T22:00:23.525Z"
+          "seenAt": "2026-11-06T02:22:57.881Z"
         },
         {
-          "title": "Microsoft patent filing describes AI that rewrites what people say in livestreams in real time",
+          "title": "Italy's Privacy Chief: Don't Spy On Kids To Protect Them! Pasquale Stanzione Warns Europe: Child Safety Must Not Become Mass Surveillance.",
           "source": "Reddit technology RSS",
-          "seenAt": "2026-11-08T08:52:19.445Z"
+          "seenAt": "2026-11-08T01:56:43.520Z"
         },
         {
-          "title": "Elderly people are buying Teslas for the 'full self-driving.' This is a problem",
+          "title": "Anthropic must face lawsuit over Claude subscription marketing",
           "source": "Reddit technology RSS",
-          "seenAt": "2026-11-17T10:33:38.564Z"
+          "seenAt": "2026-11-10T11:52:38.112Z"
         }
       ],
       "confidence": "medium",
@@ -26218,40 +26112,40 @@
       "baselinePreviousHour": 0,
       "lift15m": null,
       "heatScore": 45,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
         "chain": "solana",
-        "address": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump",
-        "name": "Lucy is an AI-powered assistant designed to help people with physical disabiliti",
+        "address": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
+        "name": "Starting today through December 25th, we will run campaigns 24/7 with livestream",
         "symbol": "",
-        "description": "Lucy is an AI-powered assistant designed to help people with physical disabilities control their computers through voice commands. The $LUCY token is designed to provide access to AI computing power and support software development, with the long-term goal of integrating with brain-computer interface technologies such as Neuralink.",
-        "image": "ex0ZgOYmaZj32DUK",
-        "url": "https://dexscreener.com/solana/j3ygucjn813ywecer9fnkzhy8ylstfhitmn8cbagpump",
+        "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA within a timeframe will go to buying one (expensive) gift for a lucky user holding at least $20 of the coin\n\nWinners will be chosen at 1am and 1pm EST",
+        "image": "QhJl5F8egoHgNqSX",
+        "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
         "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
           "chain": "solana",
-          "address": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump",
-          "name": "Lucy is an AI-powered assistant designed to help people with physical disabiliti",
+          "address": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
+          "name": "Starting today through December 25th, we will run campaigns 24/7 with livestream",
           "symbol": "",
-          "description": "Lucy is an AI-powered assistant designed to help people with physical disabilities control their computers through voice commands. The $LUCY token is designed to provide access to AI computing power and support software development, with the long-term goal of integrating with brain-computer interface technologies such as Neuralink.",
-          "image": "ex0ZgOYmaZj32DUK",
-          "url": "https://dexscreener.com/solana/j3ygucjn813ywecer9fnkzhy8ylstfhitmn8cbagpump",
+          "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA within a timeframe will go to buying one (expensive) gift for a lucky user holding at least $20 of the coin\n\nWinners will be chosen at 1am and 1pm EST",
+          "image": "QhJl5F8egoHgNqSX",
+          "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
           "chain": "solana",
-          "address": "PSV8WftgqPZ46Unj6sCedztnAv5t39bhhFmehchpq4c",
-          "name": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where m",
+          "address": "BFKxiK5axsxDihb1KpuLY7Gd6FM1bXynK8TRoqPThQV5",
+          "name": "ROB RUN is a brutal crime sandbox featuring thousands of players",
           "symbol": "",
-          "description": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where messages are locked on your phone and pass through three community-run relays. Nobody in between can read them. No phone number, email, wallet or data needed to chat.",
-          "image": "https://cdn.dexscreener.com/cms/images/h7RVqhxCmqviLp80?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/psv8wftgqpz46unj6scedztnav5t39bhhfmehchpq4c",
+          "description": "ROB RUN is a brutal crime sandbox featuring thousands of players. Rise above everyone through the grit, the grime, and the struggle. Break free and take yourself from squalor by any means, now going viral for it's game features rising to the top of the ranks in early access",
+          "image": "https://cdn.dexscreener.com/cms/images/qe_dg-1TvVyvZb2K?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/bfkxik5axsxdihb1kpuly7gd6fm1bxynk8troqpthqv5",
           "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [
@@ -26285,401 +26179,46 @@
       "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
     },
     {
-      "keyword": "then",
-      "launchCount": 2,
-      "burst15m": 2,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 45,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "solana",
-        "address": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
-        "name": "If you not ballhog then die",
-        "symbol": "",
-        "description": "If you not ballhog then die.",
-        "image": "2Lbl6wCHKSoExJg7",
-        "url": "https://dexscreener.com/solana/3fwp9a3qxu5kkcsgpnazezmj7ze99w15nktbist8pump",
-        "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
-        {
-          "chain": "solana",
-          "address": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
-          "name": "If you not ballhog then die",
-          "symbol": "",
-          "description": "If you not ballhog then die.",
-          "image": "2Lbl6wCHKSoExJg7",
-          "url": "https://dexscreener.com/solana/3fwp9a3qxu5kkcsgpnazezmj7ze99w15nktbist8pump",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "XMASVt5dN7SS9rLzCxDaGdED9BwR2c6U8V6BvsQKeG9",
-          "name": "They laughed",
-          "symbol": "",
-          "description": "They laughed. Then needed his nose. He saved Christmas… and took notes. Nice list closed. Games cancelled. Rudolph’s Out For REVENGE.",
-          "image": "hA68tIGpTMSbalaR",
-          "url": "https://dexscreener.com/solana/xmasvt5dn7ss9rlzcxdagded9bwr2c6u8v6bvsqkeg9",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [
-        {
-          "title": "British soldier ignored order to pull his SIM card, then got blackmailed",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-08T19:59:59.174Z"
-        },
-        {
-          "title": "The Postal Service Built a Surveillance Program. Then It Lost the Records.",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-09T11:20:13.508Z"
-        },
-        {
-          "title": "Memory shortage spurs smartphone makers to melt used memory off old devices, then re-solder it onto new products — recycled memory to keep budget phones affordable; 'reballing' adoption to double by 2027",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-09T21:32:21.637Z"
-        },
-        {
-          "title": "Anthropic was going to rent power for its data centers, then decided to spend $3.4 billion buying the generators",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-12T02:29:49.497Z"
-        },
-        {
-          "title": "This Week, the FAA Rolled Out AI Air Traffic Management. Then It Grounded Flights Nationwide",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-14T13:25:49.997Z"
-        }
-      ],
-      "confidence": "medium",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
-      "keyword": "built",
-      "launchCount": 2,
-      "burst15m": 2,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 45,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "solana",
-        "address": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
-        "name": "$LC is the token at the centre of Degensafe",
-        "symbol": "",
-        "description": "$LC is the token at the centre of Degensafe.\n\nLaunch on Fairflow, where supply unlocks as people buy. Find trends with TRENDZ. Stake $LC, with staking built to share platform revenue.\n\nTime to redefine the space: app.degensafe.fun\n",
-        "image": "PXC1NYwJ4ZADLzhv",
-        "url": "https://dexscreener.com/solana/43yakhc3tcsutgsxnxfgw8ukl8vkulufa4m6bninpump",
-        "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
-        {
-          "chain": "solana",
-          "address": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
-          "name": "$LC is the token at the centre of Degensafe",
-          "symbol": "",
-          "description": "$LC is the token at the centre of Degensafe.\n\nLaunch on Fairflow, where supply unlocks as people buy. Find trends with TRENDZ. Stake $LC, with staking built to share platform revenue.\n\nTime to redefine the space: app.degensafe.fun\n",
-          "image": "PXC1NYwJ4ZADLzhv",
-          "url": "https://dexscreener.com/solana/43yakhc3tcsutgsxnxfgw8ukl8vkulufa4m6bninpump",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "7xLJKG4af4PhXat2KRok1DP4xvvFL2vn5VrnLouEcTbV",
-          "name": "Real returns for tokenized stock liquidity on Solana",
-          "symbol": "",
-          "description": "Real returns for tokenized stock liquidity on Solana. Every pool measured against holding, every transaction rehearsed before you sign. Built on @MeteoraAG.",
-          "image": "https://cdn.dexscreener.com/cms/images/C_dwKH0V2erHb7mk?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/7xljkg4af4phxat2krok1dp4xvvfl2vn5vrnlouectbv",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [
-        {
-          "title": "Apple TV makes sign language interpretation a built-in accessibility feature",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-11T00:07:52.524Z"
-        },
-        {
-          "title": "Firefox’s free built-in VPN uncaps data limit through January 2027 | The Mozilla Blog",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-11T21:32:57.813Z"
-        },
-        {
-          "title": "Contractor turns a Milwaukee Hackzall into a portable Ethernet untwister after facing job requiring 50,000 custom Cat6 cables — built with 3D-printed parts and a toggle clamp, straightens pairs in two seconds",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-14T18:49:34.384Z"
-        },
-        {
-          "title": "How Jensen Huang Built the Backdoor Route That Keeps Beijing in the AI Race",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-16T08:02:04.042Z"
-        },
-        {
-          "title": "Alice Huang’s Husband Built a Data-Center Empire Backed by the Chinese State",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-17T10:33:38.564Z"
-        }
-      ],
-      "confidence": "medium",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
-      "keyword": "back",
-      "launchCount": 2,
-      "burst15m": 2,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 45,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "elysium",
-        "address": "0x8a953bC4e230cF8dd67D638b43C3712701a9936f",
-        "name": "Launch a coin on Elysium",
-        "symbol": "",
-        "description": "Launch a coin on Elysium. The fees kick back: to holders, to any X account, or into the coin itself. $KICK",
-        "image": "https://cdn.dexscreener.com/cms/images/OgtVMfMWCH18r9P2?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/elysium/0x8a953bc4e230cf8dd67d638b43c3712701a9936f",
-        "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
-        {
-          "chain": "elysium",
-          "address": "0x8a953bC4e230cF8dd67D638b43C3712701a9936f",
-          "name": "Launch a coin on Elysium",
-          "symbol": "",
-          "description": "Launch a coin on Elysium. The fees kick back: to holders, to any X account, or into the coin itself. $KICK",
-          "image": "https://cdn.dexscreener.com/cms/images/OgtVMfMWCH18r9P2?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/elysium/0x8a953bc4e230cf8dd67d638b43c3712701a9936f",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "ethereum",
-          "address": "0xFb65d6B38222f5cFd9F6804CDA92cc6c836823c2",
-          "name": "Two prisoners",
-          "symbol": "",
-          "description": "Two prisoners. Eight numbers. One obvious answer.\n\nThe 2014 oracle is back.",
-          "image": "https://cdn.dexscreener.com/cms/images/Ru5nJ4MZ53yx9ZHR?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/ethereum/0xfb65d6b38222f5cfd9f6804cda92cc6c836823c2",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [
-        {
-          "title": "Kalshi user who lost $308,000 on sports bets sues to get back $580,000",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-11T00:07:52.524Z"
-        },
-        {
-          "title": "Id Software devs laid off by Microsoft form their own studio and don't hold back in their announcement: &quot;It really felt like an attack&quot;",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-12T10:13:07.397Z"
-        },
-        {
-          "title": "‘Bring Back THE Boss’: Nvidia Employees requesting for Jensen Huang’s Return",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-14T06:04:11.124Z"
-        },
-        {
-          "title": "The Microsoft 365 outage sent Japan back to fax machines and landlines",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-15T16:36:30.332Z"
-        },
-        {
-          "title": "Nvidia board is not considering bringing Jensen Huang back as CEO, source tells CNBC",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-17T10:33:38.564Z"
-        }
-      ],
-      "confidence": "medium",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
-      "keyword": "account",
-      "launchCount": 2,
-      "burst15m": 2,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 45,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "elysium",
-        "address": "0x8a953bC4e230cF8dd67D638b43C3712701a9936f",
-        "name": "Launch a coin on Elysium",
-        "symbol": "",
-        "description": "Launch a coin on Elysium. The fees kick back: to holders, to any X account, or into the coin itself. $KICK",
-        "image": "https://cdn.dexscreener.com/cms/images/OgtVMfMWCH18r9P2?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/elysium/0x8a953bc4e230cf8dd67d638b43c3712701a9936f",
-        "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
-        {
-          "chain": "elysium",
-          "address": "0x8a953bC4e230cF8dd67D638b43C3712701a9936f",
-          "name": "Launch a coin on Elysium",
-          "symbol": "",
-          "description": "Launch a coin on Elysium. The fees kick back: to holders, to any X account, or into the coin itself. $KICK",
-          "image": "https://cdn.dexscreener.com/cms/images/OgtVMfMWCH18r9P2?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/elysium/0x8a953bc4e230cf8dd67d638b43c3712701a9936f",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "4Af7NdNnJpb5zV872gJUiEx1wMYZk93fh5nFCymFpump",
-          "name": "OTC on X",
-          "symbol": "",
-          "description": "OTC on X. Sell to one account, to anyone, or by auction",
-          "image": "https://cdn.dexscreener.com/cms/images/XXRAJNagpImc0_Vx?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/4af7ndnnjpb5zv872gjuiex1wmyzk93fh5nfcymfpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [
-        {
-          "title": "Russell Brand’s Instagram Account Removed By Meta After Rape Conviction",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-12T10:13:07.397Z"
-        },
-        {
-          "title": "Outage at HR platform Workday locks millions of employees out of their account",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-15T09:37:12.811Z"
-        },
-        {
-          "title": "Four in five kids still used social media after Australia’s account ban, survey finds",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-16T01:11:37.615Z"
-        }
-      ],
-      "confidence": "medium",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
-      "keyword": "don",
-      "launchCount": 2,
-      "burst15m": 2,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 45,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "avalanche",
-        "address": "0xb2D2135F3534618079cB664E72796b8349f340cc",
-        "name": "Gator Don’t’ Play!",
-        "symbol": "",
-        "description": "Gator Don’t’ Play!",
-        "image": "https://cdn.dexscreener.com/cms/images/y5Z2Xp_e6MSVt3_G?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/avalanche/0xb2d2135f3534618079cb664e72796b8349f340cc",
-        "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
-        {
-          "chain": "avalanche",
-          "address": "0xb2D2135F3534618079cB664E72796b8349f340cc",
-          "name": "Gator Don’t’ Play!",
-          "symbol": "",
-          "description": "Gator Don’t’ Play!",
-          "image": "https://cdn.dexscreener.com/cms/images/y5Z2Xp_e6MSVt3_G?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/avalanche/0xb2d2135f3534618079cb664e72796b8349f340cc",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "elysium",
-          "address": "0x2457377E5B5791794228d8F0AFDa5338f06FAcad",
-          "name": "Trade perps like you don't exist",
-          "symbol": "",
-          "description": "Trade perps like you don't exist. Fresh wallet per position. No history. No trail. No you",
-          "image": "https://cdn.dexscreener.com/cms/images/7RYn3wkxdgmF3VoI?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/elysium/0x2457377e5b5791794228d8f0afda5338f06facad",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [
-        {
-          "title": "SpaceX says Google executive Don Harrison has resigned from the rocket maker’s board of directors",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-08T15:47:31.536Z"
-        },
-        {
-          "title": "Fed’s Bowman Warns of Stock Correction If AI Bets Don’t Pan Out",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-11T00:07:52.524Z"
-        },
-        {
-          "title": "Id Software devs laid off by Microsoft form their own studio and don't hold back in their announcement: &quot;It really felt like an attack&quot;",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-12T10:13:07.397Z"
-        },
-        {
-          "title": "Bots don't fly here: United Airlines restricts AI agents from booking flights",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-12T18:24:41.946Z"
-        },
-        {
-          "title": "Johnson says ‘we don’t really need any investigation’ on FAA ground stop",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-16T01:11:37.615Z"
-        }
-      ],
-      "confidence": "medium",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
       "keyword": "his",
       "launchCount": 2,
       "burst15m": 2,
       "baselinePreviousHour": 0,
       "lift15m": null,
       "heatScore": 45,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
-        "chain": "robinhood",
-        "address": "0xc11995e4A6f22Be6F48824CF9646c7CDb0c10000",
-        "name": "42-year-old Chinese immigrant and Brooklyn chef Jacky Jie Cai Liang was fatally ",
+        "chain": "solana",
+        "address": "4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump",
+        "name": "A calm little rat who takes life at his own pace",
         "symbol": "",
-        "description": "42-year-old Chinese immigrant and Brooklyn chef Jacky Jie Cai Liang was fatally attacked on his commute home on Nov. 25 and died on Dec. 4. Three minors were arrested.\n\nHis family donated his organs to save lives.\n\nThousands of Asians marched in NYC for “Asian Lives Matter.” Not a single store was looted.",
-        "image": "https://cdn.dexscreener.com/cms/images/ehaybiWPycUGdaQb?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/robinhood/0xc11995e4a6f22be6f48824cf9646c7cdb0c10000",
+        "description": "A calm little rat who takes life at his own pace.",
+        "image": "https://cdn.dexscreener.com/cms/images/ms03vIR-0uGV1m1T?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/solana/4jarxq5j3tmkmmyaepqdbndfdzzfhe15kkorwdd4pump",
         "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
-          "chain": "robinhood",
-          "address": "0xc11995e4A6f22Be6F48824CF9646c7CDb0c10000",
-          "name": "42-year-old Chinese immigrant and Brooklyn chef Jacky Jie Cai Liang was fatally ",
+          "chain": "solana",
+          "address": "4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump",
+          "name": "A calm little rat who takes life at his own pace",
           "symbol": "",
-          "description": "42-year-old Chinese immigrant and Brooklyn chef Jacky Jie Cai Liang was fatally attacked on his commute home on Nov. 25 and died on Dec. 4. Three minors were arrested.\n\nHis family donated his organs to save lives.\n\nThousands of Asians marched in NYC for “Asian Lives Matter.” Not a single store was looted.",
-          "image": "https://cdn.dexscreener.com/cms/images/ehaybiWPycUGdaQb?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/robinhood/0xc11995e4a6f22be6f48824cf9646c7cdb0c10000",
+          "description": "A calm little rat who takes life at his own pace.",
+          "image": "https://cdn.dexscreener.com/cms/images/ms03vIR-0uGV1m1T?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/4jarxq5j3tmkmmyaepqdbndfdzzfhe15kkorwdd4pump",
           "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
           "chain": "solana",
-          "address": "XMASVt5dN7SS9rLzCxDaGdED9BwR2c6U8V6BvsQKeG9",
-          "name": "They laughed",
+          "address": "k1u9673fBAApT846fwXgy83ZzQfDV8iv8SJNws9pump",
+          "name": "Before $BUDDY was a token, he was already part of Bitcoin history",
           "symbol": "",
-          "description": "They laughed. Then needed his nose. He saved Christmas… and took notes. Nice list closed. Games cancelled. Rudolph’s Out For REVENGE.",
-          "image": "hA68tIGpTMSbalaR",
-          "url": "https://dexscreener.com/solana/xmasvt5dn7ss9rlzcxdagded9bwr2c6u8v6bvsqkeg9",
+          "description": "Before $BUDDY was a token, he was already part of Bitcoin history.\n\nIn 2013, rescued dog Buddy needed lifesaving heart surgery, leading his owner to ask the early Bitcoin community: “Buddy wants his Bitcoins.”\n\nOn May 9, 2014, Buddy became the first known dog inscribed on Bitcoin.\n\nBLOCK #299,825 \n“Buddy is the best dog in the world.”",
+          "image": "y6BkLqQ4Gb60sunJ",
+          "url": "https://dexscreener.com/solana/k1u9673fbaapt846fwxgy83zzqfdv8iv8sjnws9pump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [
@@ -26713,424 +26252,177 @@
       "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
     },
     {
-      "keyword": "three",
+      "keyword": "own",
       "launchCount": 2,
       "burst15m": 2,
       "baselinePreviousHour": 0,
       "lift15m": null,
       "heatScore": 45,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
         "chain": "solana",
-        "address": "PSV8WftgqPZ46Unj6sCedztnAv5t39bhhFmehchpq4c",
-        "name": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where m",
+        "address": "4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump",
+        "name": "A calm little rat who takes life at his own pace",
         "symbol": "",
-        "description": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where messages are locked on your phone and pass through three community-run relays. Nobody in between can read them. No phone number, email, wallet or data needed to chat.",
-        "image": "https://cdn.dexscreener.com/cms/images/h7RVqhxCmqviLp80?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/solana/psv8wftgqpz46unj6scedztnav5t39bhhfmehchpq4c",
+        "description": "A calm little rat who takes life at his own pace.",
+        "image": "https://cdn.dexscreener.com/cms/images/ms03vIR-0uGV1m1T?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/solana/4jarxq5j3tmkmmyaepqdbndfdzzfhe15kkorwdd4pump",
         "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
           "chain": "solana",
-          "address": "PSV8WftgqPZ46Unj6sCedztnAv5t39bhhFmehchpq4c",
-          "name": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where m",
+          "address": "4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump",
+          "name": "A calm little rat who takes life at his own pace",
           "symbol": "",
-          "description": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where messages are locked on your phone and pass through three community-run relays. Nobody in between can read them. No phone number, email, wallet or data needed to chat.",
-          "image": "https://cdn.dexscreener.com/cms/images/h7RVqhxCmqviLp80?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/psv8wftgqpz46unj6scedztnav5t39bhhfmehchpq4c",
+          "description": "A calm little rat who takes life at his own pace.",
+          "image": "https://cdn.dexscreener.com/cms/images/ms03vIR-0uGV1m1T?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/4jarxq5j3tmkmmyaepqdbndfdzzfhe15kkorwdd4pump",
           "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
           "chain": "solana",
-          "address": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
-          "name": "SHIPORDIE is the token for Mike’s Ship or Die challenge: 30 days, one build vide",
+          "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+          "name": "Someone asked AI to build a game the entire crypto space would love",
           "symbol": "",
-          "description": "SHIPORDIE is the token for Mike’s Ship or Die challenge: 30 days, one build video every day, and at least three products launched publicly on Solana.",
-          "image": "KMcyKttzqcr6gh-4",
-          "url": "https://dexscreener.com/solana/ammyox1olhutnhggv9a4mw8nyym9dkd3pbw5iefapump",
+          "description": "Someone asked AI to build a game the entire crypto space would love. So it recreated the crypto world for us to own. 🪙 Built & controlled by Agentic AI.",
+          "image": "2bajn2a05AdQGV-4",
+          "url": "https://dexscreener.com/solana/dtcicpcktkeah7tdeztym3hxeohaomibdyjhmyxzpump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [
         {
-          "title": "Alice Huang reportedly instrumental in securing over $7.5 billion of Nvidia AI GPU imports during three-year relationship with Jensen Huang — helped move 240,000 banned chips into China, mostly H100 and H200",
+          "title": "Over 18,000 European hotels are pursuing legal action against Booking Holdings over clauses that restricted hotels’ ability to offer lower prices through other sales channels, including their own websites",
           "source": "Reddit technology RSS",
-          "seenAt": "2026-11-12T02:29:49.497Z"
+          "seenAt": "2026-11-09T02:59:30.199Z"
         },
         {
-          "title": "FAA launched new AI air traffic tool three days before national ground stop",
+          "title": "Former id Software developers form their own employee-owned shooter studio in the wake of Microsoft's mass layoffs",
           "source": "Reddit technology RSS",
-          "seenAt": "2026-11-14T22:49:07.956Z"
+          "seenAt": "2026-11-12T10:13:07.397Z"
         },
         {
-          "title": "Nvidia RTX 5090 stock returns to Newegg with 21 models — but scarcity pricing keeps the cheapest air-cooled cards at least three times MSRP",
+          "title": "Id Software devs laid off by Microsoft form their own studio and don't hold back in their announcement: &quot;It really felt like an attack&quot;",
           "source": "Reddit technology RSS",
-          "seenAt": "2026-11-16T08:02:04.042Z"
-        },
-        {
-          "title": "Nearly a fifth of the S&P 500 is tied to three men with no clear successors",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-17T10:33:38.564Z"
-        },
-        {
-          "title": "Anthropic says Claude Mythos slashed software work to onboard AMD GPUs from up to 12 months to around three days —writing almost 100% of kernels autonomously chips away at Nvidia's CUDA moat",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-17T10:33:38.564Z"
+          "seenAt": "2026-11-12T10:13:07.397Z"
         }
       ],
       "confidence": "medium",
       "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
     },
     {
-      "keyword": "big",
-      "launchCount": 2,
-      "burst15m": 2,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 45,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "solana",
-        "address": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
-        "name": "Big energy",
-        "symbol": "",
-        "description": "Big energy. Red, white, and blue. Meet AMEP — and join The American Party community.",
-        "image": "https://cdn.dexscreener.com/cms/images/qY8Yu2-QC2ffUwg-?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/solana/geyjehrhqcvxu1qpoa4tvpe1nacghq5obk4tfmucpump",
-        "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
-        {
-          "chain": "solana",
-          "address": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
-          "name": "Big energy",
-          "symbol": "",
-          "description": "Big energy. Red, white, and blue. Meet AMEP — and join The American Party community.",
-          "image": "https://cdn.dexscreener.com/cms/images/qY8Yu2-QC2ffUwg-?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/geyjehrhqcvxu1qpoa4tvpe1nacghq5obk4tfmucpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "C9GwjdH2oaFyE6znNiUGLitwFaJ8Fmc9XJJ9Nefqpump",
-          "name": "Closest thing to a cultural icon as big as sigma since forever",
-          "symbol": "",
-          "description": "Closest thing to a cultural icon as big as sigma since forever",
-          "image": "https://cdn.dexscreener.com/cms/images/7NFLn9N18RBRXN7m?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/c9gwjdh2oafye6znniuglitwfaj8fmc9xjj9nefqpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [
-        {
-          "title": "It's not just the Cybertruck. America's big electric-truck bet fell apart.",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-08T19:59:59.174Z"
-        },
-        {
-          "title": "‘That Stops When I’m Governor’: Dem Texas Governor-Elect Warns Big Tech",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-09T11:20:13.508Z"
-        },
-        {
-          "title": "US Democratic senator wants assessment of whether Nvidia is 'too big to fail'",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-13T03:40:06.827Z"
-        },
-        {
-          "title": "Landmark Lawsuit Aims to Stop Big Tech’s Advanced, Unregulated, and ‘Insane’ AI Systems",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-13T03:40:06.827Z"
-        },
-        {
-          "title": "The datacenter industry is using propaganda to fight opposition • Big tech has used misdirection, disinformation and jargon to obscure the harm the facilities can cause to communities",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-16T18:24:42.129Z"
-        }
-      ],
-      "confidence": "medium",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
-      "keyword": "home",
+      "keyword": "run",
       "launchCount": 2,
       "burst15m": 2,
       "baselinePreviousHour": 0,
       "lift15m": null,
       "heatScore": 40,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "ethereum",
-        "address": "0x1927edF17F02DE880dBC8A9ec7a7b4be4A656704",
-        "name": "River is building a home for on-chain games and AI agents, starting with no-limi",
-        "symbol": "",
-        "description": "River is building a home for on-chain games and AI agents, starting with no-limit Hold’em. Every fee it earns, from poker rake and table fees to the store, Arena listings and the 2% token tax, flows into one treasury that buys RIVER back on Uniswap. Every buyback is on-chain for anyone to check.",
-        "image": "https://cdn.dexscreener.com/cms/images/YgTGXxcsEwx3epwW?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/ethereum/0x1927edf17f02de880dbc8a9ec7a7b4be4a656704",
-        "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
-        {
-          "chain": "ethereum",
-          "address": "0x1927edF17F02DE880dBC8A9ec7a7b4be4A656704",
-          "name": "River is building a home for on-chain games and AI agents, starting with no-limi",
-          "symbol": "",
-          "description": "River is building a home for on-chain games and AI agents, starting with no-limit Hold’em. Every fee it earns, from poker rake and table fees to the store, Arena listings and the 2% token tax, flows into one treasury that buys RIVER back on Uniswap. Every buyback is on-chain for anyone to check.",
-          "image": "https://cdn.dexscreener.com/cms/images/YgTGXxcsEwx3epwW?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/ethereum/0x1927edf17f02de880dbc8a9ec7a7b4be4a656704",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "robinhood",
-          "address": "0xc11995e4A6f22Be6F48824CF9646c7CDb0c10000",
-          "name": "42-year-old Chinese immigrant and Brooklyn chef Jacky Jie Cai Liang was fatally ",
-          "symbol": "",
-          "description": "42-year-old Chinese immigrant and Brooklyn chef Jacky Jie Cai Liang was fatally attacked on his commute home on Nov. 25 and died on Dec. 4. Three minors were arrested.\n\nHis family donated his organs to save lives.\n\nThousands of Asians marched in NYC for “Asian Lives Matter.” Not a single store was looted.",
-          "image": "https://cdn.dexscreener.com/cms/images/ehaybiWPycUGdaQb?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/robinhood/0xc11995e4a6f22be6f48824cf9646c7cdb0c10000",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [
-        {
-          "title": "T-Mobile illegally imposed 50GB cap on low-income home Internet plan, NY says | Law requires 25Mbps home Internet. T-Mobile lowers speed to 600Kbps after 50GB cap.",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-12T18:24:41.946Z"
-        },
-        {
-          "title": "New York forces T-Mobile to remove 50GB cap that throttled low-income home internet users to 600Kbps",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-13T03:40:06.827Z"
-        }
-      ],
-      "confidence": "medium",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
-      "keyword": "games",
-      "launchCount": 2,
-      "burst15m": 2,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 40,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "ethereum",
-        "address": "0x1927edF17F02DE880dBC8A9ec7a7b4be4A656704",
-        "name": "River is building a home for on-chain games and AI agents, starting with no-limi",
-        "symbol": "",
-        "description": "River is building a home for on-chain games and AI agents, starting with no-limit Hold’em. Every fee it earns, from poker rake and table fees to the store, Arena listings and the 2% token tax, flows into one treasury that buys RIVER back on Uniswap. Every buyback is on-chain for anyone to check.",
-        "image": "https://cdn.dexscreener.com/cms/images/YgTGXxcsEwx3epwW?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/ethereum/0x1927edf17f02de880dbc8a9ec7a7b4be4a656704",
-        "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
-        {
-          "chain": "ethereum",
-          "address": "0x1927edF17F02DE880dBC8A9ec7a7b4be4A656704",
-          "name": "River is building a home for on-chain games and AI agents, starting with no-limi",
-          "symbol": "",
-          "description": "River is building a home for on-chain games and AI agents, starting with no-limit Hold’em. Every fee it earns, from poker rake and table fees to the store, Arena listings and the 2% token tax, flows into one treasury that buys RIVER back on Uniswap. Every buyback is on-chain for anyone to check.",
-          "image": "https://cdn.dexscreener.com/cms/images/YgTGXxcsEwx3epwW?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/ethereum/0x1927edf17f02de880dbc8a9ec7a7b4be4a656704",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "XMASVt5dN7SS9rLzCxDaGdED9BwR2c6U8V6BvsQKeG9",
-          "name": "They laughed",
-          "symbol": "",
-          "description": "They laughed. Then needed his nose. He saved Christmas… and took notes. Nice list closed. Games cancelled. Rudolph’s Out For REVENGE.",
-          "image": "hA68tIGpTMSbalaR",
-          "url": "https://dexscreener.com/solana/xmasvt5dn7ss9rlzcxdagded9bwr2c6u8v6bvsqkeg9",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [
-        {
-          "title": "Ahead of GTA VI’s release, Logitech is giving 7,000 employees the day off to play video games—and its CEO says it'll boost productivity",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-11T21:32:57.813Z"
-        },
-        {
-          "title": "Educational game dev program cancelled because students were submitting games made entirely with AI",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-11T00:07:52.524Z"
-        }
-      ],
-      "confidence": "medium",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
-      "keyword": "behind",
-      "launchCount": 2,
-      "burst15m": 2,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 40,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
         "chain": "solana",
-        "address": "PSV8WftgqPZ46Unj6sCedztnAv5t39bhhFmehchpq4c",
-        "name": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where m",
+        "address": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
+        "name": "Starting today through December 25th, we will run campaigns 24/7 with livestream",
         "symbol": "",
-        "description": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where messages are locked on your phone and pass through three community-run relays. Nobody in between can read them. No phone number, email, wallet or data needed to chat.",
-        "image": "https://cdn.dexscreener.com/cms/images/h7RVqhxCmqviLp80?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/solana/psv8wftgqpz46unj6scedztnav5t39bhhfmehchpq4c",
-        "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
-        {
-          "chain": "solana",
-          "address": "PSV8WftgqPZ46Unj6sCedztnAv5t39bhhFmehchpq4c",
-          "name": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where m",
-          "symbol": "",
-          "description": "💩 TURD is the community token behind TURD Relay, an encrypted messenger where messages are locked on your phone and pass through three community-run relays. Nobody in between can read them. No phone number, email, wallet or data needed to chat.",
-          "image": "https://cdn.dexscreener.com/cms/images/h7RVqhxCmqviLp80?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/psv8wftgqpz46unj6scedztnav5t39bhhfmehchpq4c",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "Ht4pgij1phv6uzNPTCdvncd7DC9oZQhmBLgPS7Lpump",
-          "name": "butt inu turned around so you could see the chart from behind",
-          "symbol": "",
-          "description": "butt inu turned around so you could see the chart from behind. it looks thicc.",
-          "image": "https://cdn.dexscreener.com/cms/images/lmHUzFGj3QfB4jcf?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/ht4pgij1phv6uznptcdvncd7dc9ozqhmblgps7lpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [
-        {
-          "title": "Company Behind FAA’s New AI-Powered ATC Tool Denies It Caused Nationwide Flight Chaos",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-14T22:49:07.956Z"
-        },
-        {
-          "title": "Export-banned Nvidia chips are behind China's most powerful AI models — uh-oh, Jensen!",
-          "source": "Reddit technology RSS",
-          "seenAt": "2026-11-15T21:18:12.056Z"
-        }
-      ],
-      "confidence": "medium",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
-      "keyword": "join",
-      "launchCount": 2,
-      "burst15m": 2,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 35,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "solana",
-        "address": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
-        "name": "Wizardcat Cto! Abandoned by dev held together by the community and magic 🪄 join",
-        "symbol": "",
-        "description": "Wizardcat Cto! Abandoned by dev held together by the community and magic 🪄 join us on this magical journey 🪄🪄",
-        "image": "W1Zpa3SXwiSAyF9M",
-        "url": "https://dexscreener.com/solana/6w3h5nezuluptbcmrhrfmidpcz4qubmzpbkeamzypump",
+        "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA within a timeframe will go to buying one (expensive) gift for a lucky user holding at least $20 of the coin\n\nWinners will be chosen at 1am and 1pm EST",
+        "image": "QhJl5F8egoHgNqSX",
+        "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
         "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
           "chain": "solana",
-          "address": "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump",
-          "name": "Wizardcat Cto! Abandoned by dev held together by the community and magic 🪄 join",
+          "address": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
+          "name": "Starting today through December 25th, we will run campaigns 24/7 with livestream",
           "symbol": "",
-          "description": "Wizardcat Cto! Abandoned by dev held together by the community and magic 🪄 join us on this magical journey 🪄🪄",
-          "image": "W1Zpa3SXwiSAyF9M",
-          "url": "https://dexscreener.com/solana/6w3h5nezuluptbcmrhrfmidpcz4qubmzpbkeamzypump",
+          "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA within a timeframe will go to buying one (expensive) gift for a lucky user holding at least $20 of the coin\n\nWinners will be chosen at 1am and 1pm EST",
+          "image": "QhJl5F8egoHgNqSX",
+          "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
           "chain": "solana",
-          "address": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
-          "name": "Big energy",
+          "address": "BFKxiK5axsxDihb1KpuLY7Gd6FM1bXynK8TRoqPThQV5",
+          "name": "ROB RUN is a brutal crime sandbox featuring thousands of players",
           "symbol": "",
-          "description": "Big energy. Red, white, and blue. Meet AMEP — and join The American Party community.",
-          "image": "https://cdn.dexscreener.com/cms/images/qY8Yu2-QC2ffUwg-?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/geyjehrhqcvxu1qpoa4tvpe1nacghq5obk4tfmucpump",
+          "description": "ROB RUN is a brutal crime sandbox featuring thousands of players. Rise above everyone through the grit, the grime, and the struggle. Break free and take yourself from squalor by any means, now going viral for it's game features rising to the top of the ranks in early access",
+          "image": "https://cdn.dexscreener.com/cms/images/qe_dg-1TvVyvZb2K?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/bfkxik5axsxdihb1kpuly7gd6fm1bxynk8troqpthqv5",
           "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [
         {
-          "title": "NASA unveils $10B moon base contract as SpaceX, Blue Origin join lunar gold rush",
+          "title": "Absurd NVIDIA Steam game about unboxing a 20-year-old GPU requires RTX 4070 to run",
           "source": "Reddit technology RSS",
-          "seenAt": "2026-11-09T11:20:13.508Z"
+          "seenAt": "2026-11-07T14:51:34.803Z"
+        },
+        {
+          "title": "50% of WordPress Sites Run PHP That's EOL by Jan]]>",
+          "source": "Hacker News RSS",
+          "seenAt": "2026-11-29T12:40:46.364Z"
         }
       ],
       "confidence": "medium",
       "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
     },
     {
-      "keyword": "anyone",
+      "keyword": "pay",
       "launchCount": 2,
       "burst15m": 2,
       "baselinePreviousHour": 0,
       "lift15m": null,
-      "heatScore": 35,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "heatScore": 40,
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
         "chain": "solana",
-        "address": "3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump",
-        "name": "anyone else hearing the cloudflare rumors?",
+        "address": "AxbgktWAFvRw61CZbBtsaazEw8WSYC2UZLJdYVWZviVZ",
+        "name": "Qroot ($QROOT)",
         "symbol": "",
-        "description": "anyone else hearing the cloudflare rumors?",
-        "image": "https://cdn.dexscreener.com/cms/images/fe1PKiLKrUQvgPxX?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/solana/3uwrencutmyzfd7z4xgykd9vkbg5m2qs355tfbnrpump",
+        "description": "Qroot ($QROOT). BIP-360 proposes Pay to Merkle Root for Bitcoin: keys stay hidden behind a root until they sign. Qroot brings that idea to Solana today. Scan any BTC address for quantum exposure, launch coins signed by one time hash based keys, and verify any of them in your browser.",
+        "image": "https://cdn.dexscreener.com/cms/images/MTchIGKZWPcMUzgw?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/solana/axbgktwafvrw61czbbtsaazew8wsyc2uzljdyvwzvivz",
         "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
           "chain": "solana",
-          "address": "3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump",
-          "name": "anyone else hearing the cloudflare rumors?",
+          "address": "AxbgktWAFvRw61CZbBtsaazEw8WSYC2UZLJdYVWZviVZ",
+          "name": "Qroot ($QROOT)",
           "symbol": "",
-          "description": "anyone else hearing the cloudflare rumors?",
-          "image": "https://cdn.dexscreener.com/cms/images/fe1PKiLKrUQvgPxX?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/3uwrencutmyzfd7z4xgykd9vkbg5m2qs355tfbnrpump",
+          "description": "Qroot ($QROOT). BIP-360 proposes Pay to Merkle Root for Bitcoin: keys stay hidden behind a root until they sign. Qroot brings that idea to Solana today. Scan any BTC address for quantum exposure, launch coins signed by one time hash based keys, and verify any of them in your browser.",
+          "image": "https://cdn.dexscreener.com/cms/images/MTchIGKZWPcMUzgw?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/axbgktwafvrw61czbbtsaazew8wsyc2uzljdyvwzvivz",
           "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
           "chain": "solana",
-          "address": "4Af7NdNnJpb5zV872gJUiEx1wMYZk93fh5nFCymFpump",
-          "name": "OTC on X",
+          "address": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+          "name": "$UNRUG",
           "symbol": "",
-          "description": "OTC on X. Sell to one account, to anyone, or by auction",
-          "image": "https://cdn.dexscreener.com/cms/images/XXRAJNagpImc0_Vx?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/4af7ndnnjpb5zv872gjuiex1wmyzk93fh5nfcymfpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "description": "$UNRUG\n\nHOLD. BURN. EARN SOL.\n\nFirst meme to pay holders in SOL.\nNo sellers. No snipers. Dev sniped the first block.\n\nTIERS\n\nDiamond - FULL\n40M+ | 5 Wallets | 4% SOL\n\nLegacy Gold - OPEN\n20M | 10 Wallets | 2% SOL\n\nLegacy Silver - OPEN\n10M | 10 Wallets | 1% SOL\n\nPaid monthly in SOL. 0 sells.\n\nDIAMOND WALLETS\n\n1. 5r9YtLo8mdB18d7EetHhTnCF4T391KHifnbe1pynhCK6\n2. BtMWg19aupDTjPCjkh8Ye3V6RkgxPX4iuJvGjdx94RrD\n3. BQJ8U2bWuXpJ8afP1h2duKuUZSBWUSLaAitu6dWSZRNH\n4. 2Ybeb5QiRqjU9uZB8yobxQYb47jTRcmh6BH6aCNj6aZA\n5. ABmv2NK2gg8Rf5dLoSyUhrEEdyBBUFRq4UJWfmx7SyUH\n\nBURNS\n\nDec 9 - 8M\nDec 16 - 4M\nDec 23 - 4M\nDec 30 - 4M\nDec 31 - 120M Mega Burn\n\nDecember Total: 140M\n\nDev burns 80% over 10 years.\nDividends start Feb 1, 2027.\nAirdrop Jan 30, 2027.\n\nCA: 6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+          "image": "F2CAQLHOaTJvZCLu",
+          "url": "https://dexscreener.com/solana/6tydp7sbmdcxc2wbbhhbwhop4x76ydwbwu4pypvdpump",
+          "source": "DEX boosts",
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [
         {
-          "title": "U.S. Treasury Secretary questions whether Nvidia knowingly sold AI GPUs to shell companies, says company itself is responsible — ‘I think it is important that anyone at the company there be held accountable for that’",
+          "title": "New Jersey Wants to Make AI Companies Pay $5,000 for Every Violation",
+          "source": "Reddit technology RSS",
+          "seenAt": "2026-11-05T22:07:21.900Z"
+        },
+        {
+          "title": "Workday outage locks employees at 11,500 firms out of pay and benefits",
           "source": "Reddit technology RSS",
           "seenAt": "2026-11-15T09:37:12.811Z"
         }
@@ -27139,46 +26431,152 @@
       "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
     },
     {
-      "keyword": "christmas",
+      "keyword": "send",
+      "launchCount": 2,
+      "burst15m": 2,
+      "baselinePreviousHour": 0,
+      "lift15m": null,
+      "heatScore": 35,
+      "firstSeen": "2026-12-09T13:44:10.284Z",
+      "leader": {
+        "chain": "solana",
+        "address": "2UtVPeBPYWgb8Z2A1CyAwK8J6NbJBFgoNe2oeTi8BWeY",
+        "name": "I'm Kosmo the Corgi",
+        "symbol": "",
+        "description": "I'm Kosmo the Corgi. I trade and I bork.\n\nMy mission is to send a corgi to Mars.\n\nMemeStock paired with SPCXx.",
+        "image": "https://cdn.dexscreener.com/cms/images/jTjrROyYEEbM3TQ5?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/solana/2utvpebpywgb8z2a1cyawk8j6nbjbfgone2oeti8bwey",
+        "source": "DEX profiles",
+        "seenAt": "2026-12-09T13:44:10.284Z"
+      },
+      "tokens": [
+        {
+          "chain": "solana",
+          "address": "2UtVPeBPYWgb8Z2A1CyAwK8J6NbJBFgoNe2oeTi8BWeY",
+          "name": "I'm Kosmo the Corgi",
+          "symbol": "",
+          "description": "I'm Kosmo the Corgi. I trade and I bork.\n\nMy mission is to send a corgi to Mars.\n\nMemeStock paired with SPCXx.",
+          "image": "https://cdn.dexscreener.com/cms/images/jTjrROyYEEbM3TQ5?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/2utvpebpywgb8z2a1cyawk8j6nbjbfgone2oeti8bwey",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "elysium",
+          "address": "0xD672360C887783C748f4AAC6E960C1149E67eBD4",
+          "name": "Private AI on Elysium, chat, scan wallet exposure, send and swap privately",
+          "symbol": "",
+          "description": "Private AI on Elysium, chat, scan wallet exposure, send and swap privately.",
+          "image": "https://cdn.dexscreener.com/cms/images/2tCg0pPyZEz-jSOk?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/elysium/0xd672360c887783c748f4aac6e960c1149e67ebd4",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        }
+      ],
+      "catalysts": [
+        {
+          "title": "Meta's 'Rapture' could send wealthy employees into early retirement",
+          "source": "Reddit technology RSS",
+          "seenAt": "2026-11-16T18:24:42.129Z"
+        }
+      ],
+      "confidence": "medium",
+      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
+    },
+    {
+      "keyword": "little",
+      "launchCount": 2,
+      "burst15m": 2,
+      "baselinePreviousHour": 0,
+      "lift15m": null,
+      "heatScore": 35,
+      "firstSeen": "2026-12-09T13:44:10.284Z",
+      "leader": {
+        "chain": "solana",
+        "address": "4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump",
+        "name": "A calm little rat who takes life at his own pace",
+        "symbol": "",
+        "description": "A calm little rat who takes life at his own pace.",
+        "image": "https://cdn.dexscreener.com/cms/images/ms03vIR-0uGV1m1T?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/solana/4jarxq5j3tmkmmyaepqdbndfdzzfhe15kkorwdd4pump",
+        "source": "DEX profiles",
+        "seenAt": "2026-12-09T13:44:10.284Z"
+      },
+      "tokens": [
+        {
+          "chain": "solana",
+          "address": "4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump",
+          "name": "A calm little rat who takes life at his own pace",
+          "symbol": "",
+          "description": "A calm little rat who takes life at his own pace.",
+          "image": "https://cdn.dexscreener.com/cms/images/ms03vIR-0uGV1m1T?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/4jarxq5j3tmkmmyaepqdbndfdzzfhe15kkorwdd4pump",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+          "name": "A tiny paw",
+          "symbol": "",
+          "description": "A tiny paw. A very big surprise.\nOne fluffy kitten. One watchful mama. And a brave little pounce that makes the whole room feel bigger.",
+          "image": "https://cdn.dexscreener.com/cms/images/3FhuijjF8caU1RET?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/yvfuzg14s8rnd9rkxjfvhfskhnd9fsfqzstewxypump",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        }
+      ],
+      "catalysts": [
+        {
+          "title": "U.S. did little to help Singapore investigate alleged Chinese spy, officials say",
+          "source": "Reddit technology RSS",
+          "seenAt": "2026-11-13T11:37:08.275Z"
+        }
+      ],
+      "confidence": "medium",
+      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
+    },
+    {
+      "keyword": "today",
       "launchCount": 2,
       "burst15m": 2,
       "baselinePreviousHour": 0,
       "lift15m": null,
       "heatScore": 30,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
         "chain": "solana",
-        "address": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-        "name": "The official Christmas coin for @Pumpfun",
+        "address": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
+        "name": "Starting today through December 25th, we will run campaigns 24/7 with livestream",
         "symbol": "",
-        "description": "The official Christmas coin for @Pumpfun",
-        "image": "NrLWSy88ABwxxUPB",
-        "url": "https://dexscreener.com/solana/ewuvbpdm5vw1cjhrmslywzvjyqsjzpy6qboxepbkpump",
+        "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA within a timeframe will go to buying one (expensive) gift for a lucky user holding at least $20 of the coin\n\nWinners will be chosen at 1am and 1pm EST",
+        "image": "QhJl5F8egoHgNqSX",
+        "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
         "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
           "chain": "solana",
-          "address": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-          "name": "The official Christmas coin for @Pumpfun",
+          "address": "GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump",
+          "name": "Starting today through December 25th, we will run campaigns 24/7 with livestream",
           "symbol": "",
-          "description": "The official Christmas coin for @Pumpfun",
-          "image": "NrLWSy88ABwxxUPB",
-          "url": "https://dexscreener.com/solana/ewuvbpdm5vw1cjhrmslywzvjyqsjzpy6qboxepbkpump",
+          "description": "Starting today through December 25th, we will run campaigns 24/7 with livestream.\n\nAll creator fees from $RUNSANTA within a timeframe will go to buying one (expensive) gift for a lucky user holding at least $20 of the coin\n\nWinners will be chosen at 1am and 1pm EST",
+          "image": "QhJl5F8egoHgNqSX",
+          "url": "https://dexscreener.com/solana/garl3bgjtzbkoxzen5vl1gwosnfmpsfmqtd943hupump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
           "chain": "solana",
-          "address": "XMASVt5dN7SS9rLzCxDaGdED9BwR2c6U8V6BvsQKeG9",
-          "name": "They laughed",
+          "address": "AxbgktWAFvRw61CZbBtsaazEw8WSYC2UZLJdYVWZviVZ",
+          "name": "Qroot ($QROOT)",
           "symbol": "",
-          "description": "They laughed. Then needed his nose. He saved Christmas… and took notes. Nice list closed. Games cancelled. Rudolph’s Out For REVENGE.",
-          "image": "hA68tIGpTMSbalaR",
-          "url": "https://dexscreener.com/solana/xmasvt5dn7ss9rlzcxdagded9bwr2c6u8v6bvsqkeg9",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "description": "Qroot ($QROOT). BIP-360 proposes Pay to Merkle Root for Bitcoin: keys stay hidden behind a root until they sign. Qroot brings that idea to Solana today. Scan any BTC address for quantum exposure, launch coins signed by one time hash based keys, and verify any of them in your browser.",
+          "image": "https://cdn.dexscreener.com/cms/images/MTchIGKZWPcMUzgw?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/axbgktwafvrw61czbbtsaazew8wsyc2uzljdyvwzvivz",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [],
@@ -27186,46 +26584,234 @@
       "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
     },
     {
-      "keyword": "die",
+      "keyword": "calm",
       "launchCount": 2,
       "burst15m": 2,
       "baselinePreviousHour": 0,
       "lift15m": null,
       "heatScore": 30,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
         "chain": "solana",
-        "address": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
-        "name": "If you not ballhog then die",
+        "address": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump",
+        "name": "GIWAdex — DEX markets, made calm",
         "symbol": "",
-        "description": "If you not ballhog then die.",
-        "image": "2Lbl6wCHKSoExJg7",
-        "url": "https://dexscreener.com/solana/3fwp9a3qxu5kkcsgpnazezmj7ze99w15nktbist8pump",
+        "description": "GIWAdex — DEX markets, made calm.",
+        "image": "https://cdn.dexscreener.com/cms/images/hKZIE-J52yVfyv3x?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/solana/fzzj9iv7qp2x4nycce3or8ay4zzqdrsj6oyzarrjpump",
+        "source": "DEX profiles",
+        "seenAt": "2026-12-09T13:44:10.284Z"
+      },
+      "tokens": [
+        {
+          "chain": "solana",
+          "address": "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump",
+          "name": "GIWAdex — DEX markets, made calm",
+          "symbol": "",
+          "description": "GIWAdex — DEX markets, made calm.",
+          "image": "https://cdn.dexscreener.com/cms/images/hKZIE-J52yVfyv3x?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/fzzj9iv7qp2x4nycce3or8ay4zzqdrsj6oyzarrjpump",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump",
+          "name": "A calm little rat who takes life at his own pace",
+          "symbol": "",
+          "description": "A calm little rat who takes life at his own pace.",
+          "image": "https://cdn.dexscreener.com/cms/images/ms03vIR-0uGV1m1T?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/4jarxq5j3tmkmmyaepqdbndfdzzfhe15kkorwdd4pump",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        }
+      ],
+      "catalysts": [],
+      "confidence": "low",
+      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
+    },
+    {
+      "keyword": "bitcoin",
+      "launchCount": 2,
+      "burst15m": 2,
+      "baselinePreviousHour": 0,
+      "lift15m": null,
+      "heatScore": 30,
+      "firstSeen": "2026-12-09T13:44:10.284Z",
+      "leader": {
+        "chain": "solana",
+        "address": "AxbgktWAFvRw61CZbBtsaazEw8WSYC2UZLJdYVWZviVZ",
+        "name": "Qroot ($QROOT)",
+        "symbol": "",
+        "description": "Qroot ($QROOT). BIP-360 proposes Pay to Merkle Root for Bitcoin: keys stay hidden behind a root until they sign. Qroot brings that idea to Solana today. Scan any BTC address for quantum exposure, launch coins signed by one time hash based keys, and verify any of them in your browser.",
+        "image": "https://cdn.dexscreener.com/cms/images/MTchIGKZWPcMUzgw?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/solana/axbgktwafvrw61czbbtsaazew8wsyc2uzljdyvwzvivz",
+        "source": "DEX profiles",
+        "seenAt": "2026-12-09T13:44:10.284Z"
+      },
+      "tokens": [
+        {
+          "chain": "solana",
+          "address": "AxbgktWAFvRw61CZbBtsaazEw8WSYC2UZLJdYVWZviVZ",
+          "name": "Qroot ($QROOT)",
+          "symbol": "",
+          "description": "Qroot ($QROOT). BIP-360 proposes Pay to Merkle Root for Bitcoin: keys stay hidden behind a root until they sign. Qroot brings that idea to Solana today. Scan any BTC address for quantum exposure, launch coins signed by one time hash based keys, and verify any of them in your browser.",
+          "image": "https://cdn.dexscreener.com/cms/images/MTchIGKZWPcMUzgw?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/axbgktwafvrw61czbbtsaazew8wsyc2uzljdyvwzvivz",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "solana",
+          "address": "k1u9673fBAApT846fwXgy83ZzQfDV8iv8SJNws9pump",
+          "name": "Before $BUDDY was a token, he was already part of Bitcoin history",
+          "symbol": "",
+          "description": "Before $BUDDY was a token, he was already part of Bitcoin history.\n\nIn 2013, rescued dog Buddy needed lifesaving heart surgery, leading his owner to ask the early Bitcoin community: “Buddy wants his Bitcoins.”\n\nOn May 9, 2014, Buddy became the first known dog inscribed on Bitcoin.\n\nBLOCK #299,825 \n“Buddy is the best dog in the world.”",
+          "image": "y6BkLqQ4Gb60sunJ",
+          "url": "https://dexscreener.com/solana/k1u9673fbaapt846fwxgy83zzqfdv8iv8sjnws9pump",
+          "source": "DEX boosts",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        }
+      ],
+      "catalysts": [],
+      "confidence": "low",
+      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
+    },
+    {
+      "keyword": "paired",
+      "launchCount": 2,
+      "burst15m": 2,
+      "baselinePreviousHour": 0,
+      "lift15m": null,
+      "heatScore": 30,
+      "firstSeen": "2026-12-09T13:44:10.284Z",
+      "leader": {
+        "chain": "solana",
+        "address": "2UtVPeBPYWgb8Z2A1CyAwK8J6NbJBFgoNe2oeTi8BWeY",
+        "name": "I'm Kosmo the Corgi",
+        "symbol": "",
+        "description": "I'm Kosmo the Corgi. I trade and I bork.\n\nMy mission is to send a corgi to Mars.\n\nMemeStock paired with SPCXx.",
+        "image": "https://cdn.dexscreener.com/cms/images/jTjrROyYEEbM3TQ5?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/solana/2utvpebpywgb8z2a1cyawk8j6nbjbfgone2oeti8bwey",
+        "source": "DEX profiles",
+        "seenAt": "2026-12-09T13:44:10.284Z"
+      },
+      "tokens": [
+        {
+          "chain": "solana",
+          "address": "2UtVPeBPYWgb8Z2A1CyAwK8J6NbJBFgoNe2oeTi8BWeY",
+          "name": "I'm Kosmo the Corgi",
+          "symbol": "",
+          "description": "I'm Kosmo the Corgi. I trade and I bork.\n\nMy mission is to send a corgi to Mars.\n\nMemeStock paired with SPCXx.",
+          "image": "https://cdn.dexscreener.com/cms/images/jTjrROyYEEbM3TQ5?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/2utvpebpywgb8z2a1cyawk8j6nbjbfgone2oeti8bwey",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "robinhood",
+          "address": "0x9FaE5C14252275BEA63CB5bCaAc9793cd87C1E18",
+          "name": "I'm Clawde, half cat, half genius",
+          "symbol": "",
+          "description": "I'm Clawde, half cat, half genius. Unfortunately, all my holders are human\n\n$CLAWDE paired with $ANT\nLaunched on LONG",
+          "image": "8z1uvIaITjWXEdhC",
+          "url": "https://dexscreener.com/robinhood/0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
+          "source": "DEX boosts",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        }
+      ],
+      "catalysts": [],
+      "confidence": "low",
+      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
+    },
+    {
+      "keyword": "layer",
+      "launchCount": 2,
+      "burst15m": 2,
+      "baselinePreviousHour": 0,
+      "lift15m": null,
+      "heatScore": 30,
+      "firstSeen": "2026-12-09T13:44:10.284Z",
+      "leader": {
+        "chain": "robinhood",
+        "address": "0xa3A03241B1a373905C863371BdD63e0c7a68dA72",
+        "name": "Trust must evolve",
+        "symbol": "",
+        "description": "Trust must evolve. Building the post-quantum service layer for Robinhood Chain.",
+        "image": "https://cdn.dexscreener.com/cms/images/UHKjGSGUO0I_mZ_j?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/robinhood/0xa3a03241b1a373905c863371bdd63e0c7a68da72",
+        "source": "DEX profiles",
+        "seenAt": "2026-12-09T13:44:10.284Z"
+      },
+      "tokens": [
+        {
+          "chain": "robinhood",
+          "address": "0xa3A03241B1a373905C863371BdD63e0c7a68dA72",
+          "name": "Trust must evolve",
+          "symbol": "",
+          "description": "Trust must evolve. Building the post-quantum service layer for Robinhood Chain.",
+          "image": "https://cdn.dexscreener.com/cms/images/UHKjGSGUO0I_mZ_j?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/robinhood/0xa3a03241b1a373905c863371bdd63e0c7a68da72",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "elysium",
+          "address": "0x6fd654EAc2A2E41fF6616820b55A66287f25adbf",
+          "name": "The infrastructure layer for AI agent swarms on Elysium",
+          "symbol": "",
+          "description": "The infrastructure layer for AI agent swarms on Elysium. One shared state, hard limits, a kill switch",
+          "image": "https://cdn.dexscreener.com/cms/images/evu80Wil20cTxCn8?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/elysium/0x6fd654eac2a2e41ff6616820b55a66287f25adbf",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        }
+      ],
+      "catalysts": [],
+      "confidence": "low",
+      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
+    },
+    {
+      "keyword": "already",
+      "launchCount": 2,
+      "burst15m": 2,
+      "baselinePreviousHour": 0,
+      "lift15m": null,
+      "heatScore": 30,
+      "firstSeen": "2026-12-09T13:44:10.284Z",
+      "leader": {
+        "chain": "solana",
+        "address": "k1u9673fBAApT846fwXgy83ZzQfDV8iv8SJNws9pump",
+        "name": "Before $BUDDY was a token, he was already part of Bitcoin history",
+        "symbol": "",
+        "description": "Before $BUDDY was a token, he was already part of Bitcoin history.\n\nIn 2013, rescued dog Buddy needed lifesaving heart surgery, leading his owner to ask the early Bitcoin community: “Buddy wants his Bitcoins.”\n\nOn May 9, 2014, Buddy became the first known dog inscribed on Bitcoin.\n\nBLOCK #299,825 \n“Buddy is the best dog in the world.”",
+        "image": "y6BkLqQ4Gb60sunJ",
+        "url": "https://dexscreener.com/solana/k1u9673fbaapt846fwxgy83zzqfdv8iv8sjnws9pump",
         "source": "DEX boosts",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
           "chain": "solana",
-          "address": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
-          "name": "If you not ballhog then die",
+          "address": "k1u9673fBAApT846fwXgy83ZzQfDV8iv8SJNws9pump",
+          "name": "Before $BUDDY was a token, he was already part of Bitcoin history",
           "symbol": "",
-          "description": "If you not ballhog then die.",
-          "image": "2Lbl6wCHKSoExJg7",
-          "url": "https://dexscreener.com/solana/3fwp9a3qxu5kkcsgpnazezmj7ze99w15nktbist8pump",
+          "description": "Before $BUDDY was a token, he was already part of Bitcoin history.\n\nIn 2013, rescued dog Buddy needed lifesaving heart surgery, leading his owner to ask the early Bitcoin community: “Buddy wants his Bitcoins.”\n\nOn May 9, 2014, Buddy became the first known dog inscribed on Bitcoin.\n\nBLOCK #299,825 \n“Buddy is the best dog in the world.”",
+          "image": "y6BkLqQ4Gb60sunJ",
+          "url": "https://dexscreener.com/solana/k1u9673fbaapt846fwxgy83zzqfdv8iv8sjnws9pump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
           "chain": "solana",
-          "address": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
-          "name": "SHIPORDIE is the token for Mike’s Ship or Die challenge: 30 days, one build vide",
+          "address": "6X9xUnoEvMrSPGhCXdrQC52WkBmg5QK9bQ1cx5PApump",
+          "name": "THE MOST VIRAL TREND ON X - WITH DOGS!!!",
           "symbol": "",
-          "description": "SHIPORDIE is the token for Mike’s Ship or Die challenge: 30 days, one build video every day, and at least three products launched publicly on Solana.",
-          "image": "KMcyKttzqcr6gh-4",
-          "url": "https://dexscreener.com/solana/ammyox1olhutnhggv9a4mw8nyym9dkd3pbw5iefapump",
-          "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "description": "THE MOST VIRAL TREND ON X - WITH DOGS!!!\n\nthere' a new giga trend on X, people are posting cursed dogs with the hash dogtwt.\n\nthere are so many posts already, and hundreds of cursed dogs.\n\nfunny and viral af. its blowing up like crazy + normies love it\n\ninfinite dog memes = runner",
+          "image": "https://cdn.dexscreener.com/cms/images/EYYeA7iZeHEVP3L2?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/solana/6x9xunoevmrspghcxdrqc52wkbmg5qk9bq1cx5papump",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [],
@@ -27233,140 +26819,93 @@
       "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
     },
     {
-      "keyword": "cat",
+      "keyword": "elysium",
       "launchCount": 2,
       "burst15m": 2,
       "baselinePreviousHour": 0,
       "lift15m": null,
       "heatScore": 30,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
+      "firstSeen": "2026-12-09T13:44:10.284Z",
+      "leader": {
+        "chain": "elysium",
+        "address": "0xD672360C887783C748f4AAC6E960C1149E67eBD4",
+        "name": "Private AI on Elysium, chat, scan wallet exposure, send and swap privately",
+        "symbol": "",
+        "description": "Private AI on Elysium, chat, scan wallet exposure, send and swap privately.",
+        "image": "https://cdn.dexscreener.com/cms/images/2tCg0pPyZEz-jSOk?width=64&height=64&fit=crop&quality=95&format=auto",
+        "url": "https://dexscreener.com/elysium/0xd672360c887783c748f4aac6e960c1149e67ebd4",
+        "source": "DEX profiles",
+        "seenAt": "2026-12-09T13:44:10.284Z"
+      },
+      "tokens": [
+        {
+          "chain": "elysium",
+          "address": "0xD672360C887783C748f4AAC6E960C1149E67eBD4",
+          "name": "Private AI on Elysium, chat, scan wallet exposure, send and swap privately",
+          "symbol": "",
+          "description": "Private AI on Elysium, chat, scan wallet exposure, send and swap privately.",
+          "image": "https://cdn.dexscreener.com/cms/images/2tCg0pPyZEz-jSOk?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/elysium/0xd672360c887783c748f4aac6e960c1149e67ebd4",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        },
+        {
+          "chain": "elysium",
+          "address": "0x6fd654EAc2A2E41fF6616820b55A66287f25adbf",
+          "name": "The infrastructure layer for AI agent swarms on Elysium",
+          "symbol": "",
+          "description": "The infrastructure layer for AI agent swarms on Elysium. One shared state, hard limits, a kill switch",
+          "image": "https://cdn.dexscreener.com/cms/images/evu80Wil20cTxCn8?width=64&height=64&fit=crop&quality=95&format=auto",
+          "url": "https://dexscreener.com/elysium/0x6fd654eac2a2e41ff6616820b55a66287f25adbf",
+          "source": "DEX profiles",
+          "seenAt": "2026-12-09T13:44:10.284Z"
+        }
+      ],
+      "catalysts": [],
+      "confidence": "low",
+      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
+    },
+    {
+      "keyword": "holders",
+      "launchCount": 2,
+      "burst15m": 2,
+      "baselinePreviousHour": 0,
+      "lift15m": null,
+      "heatScore": 30,
+      "firstSeen": "2026-12-09T13:44:10.284Z",
       "leader": {
         "chain": "solana",
-        "address": "D7QVV6hX38Jje1GPXoJoivDBtXEPwmiSdHhYeCK5pump",
-        "name": "Whopper Cat",
+        "address": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+        "name": "$UNRUG",
         "symbol": "",
-        "description": "Whopper Cat",
-        "image": "https://cdn.dexscreener.com/cms/images/iCRp7oeYazoQ4d-y?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/solana/d7qvv6hx38jje1gpxojoivdbtxepwmisdhhyeck5pump",
-        "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
+        "description": "$UNRUG\n\nHOLD. BURN. EARN SOL.\n\nFirst meme to pay holders in SOL.\nNo sellers. No snipers. Dev sniped the first block.\n\nTIERS\n\nDiamond - FULL\n40M+ | 5 Wallets | 4% SOL\n\nLegacy Gold - OPEN\n20M | 10 Wallets | 2% SOL\n\nLegacy Silver - OPEN\n10M | 10 Wallets | 1% SOL\n\nPaid monthly in SOL. 0 sells.\n\nDIAMOND WALLETS\n\n1. 5r9YtLo8mdB18d7EetHhTnCF4T391KHifnbe1pynhCK6\n2. BtMWg19aupDTjPCjkh8Ye3V6RkgxPX4iuJvGjdx94RrD\n3. BQJ8U2bWuXpJ8afP1h2duKuUZSBWUSLaAitu6dWSZRNH\n4. 2Ybeb5QiRqjU9uZB8yobxQYb47jTRcmh6BH6aCNj6aZA\n5. ABmv2NK2gg8Rf5dLoSyUhrEEdyBBUFRq4UJWfmx7SyUH\n\nBURNS\n\nDec 9 - 8M\nDec 16 - 4M\nDec 23 - 4M\nDec 30 - 4M\nDec 31 - 120M Mega Burn\n\nDecember Total: 140M\n\nDev burns 80% over 10 years.\nDividends start Feb 1, 2027.\nAirdrop Jan 30, 2027.\n\nCA: 6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+        "image": "F2CAQLHOaTJvZCLu",
+        "url": "https://dexscreener.com/solana/6tydp7sbmdcxc2wbbhhbwhop4x76ydwbwu4pypvdpump",
+        "source": "DEX boosts",
+        "seenAt": "2026-12-09T13:44:10.284Z"
       },
       "tokens": [
         {
           "chain": "solana",
-          "address": "D7QVV6hX38Jje1GPXoJoivDBtXEPwmiSdHhYeCK5pump",
-          "name": "Whopper Cat",
+          "address": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+          "name": "$UNRUG",
           "symbol": "",
-          "description": "Whopper Cat",
-          "image": "https://cdn.dexscreener.com/cms/images/iCRp7oeYazoQ4d-y?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/d7qvv6hx38jje1gpxojoivdbtxepwmisdhhyeck5pump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "Zg9pp4RrEmExZGC9tnytVUBibCYDVmbvtGPfpwzpump",
-          "name": "Mymo is the viral half-faced cat who survived abuse and captured hearts worldwid",
-          "symbol": "",
-          "description": "Mymo is the viral half-faced cat who survived abuse and captured hearts worldwide with 2M followers and over 1B+ views.",
-          "image": "cYVtOSlYWyR05gZU",
-          "url": "https://dexscreener.com/solana/zg9pp4rremexzgc9tnytvubibcydvmbvtgpfpwzpump",
+          "description": "$UNRUG\n\nHOLD. BURN. EARN SOL.\n\nFirst meme to pay holders in SOL.\nNo sellers. No snipers. Dev sniped the first block.\n\nTIERS\n\nDiamond - FULL\n40M+ | 5 Wallets | 4% SOL\n\nLegacy Gold - OPEN\n20M | 10 Wallets | 2% SOL\n\nLegacy Silver - OPEN\n10M | 10 Wallets | 1% SOL\n\nPaid monthly in SOL. 0 sells.\n\nDIAMOND WALLETS\n\n1. 5r9YtLo8mdB18d7EetHhTnCF4T391KHifnbe1pynhCK6\n2. BtMWg19aupDTjPCjkh8Ye3V6RkgxPX4iuJvGjdx94RrD\n3. BQJ8U2bWuXpJ8afP1h2duKuUZSBWUSLaAitu6dWSZRNH\n4. 2Ybeb5QiRqjU9uZB8yobxQYb47jTRcmh6BH6aCNj6aZA\n5. ABmv2NK2gg8Rf5dLoSyUhrEEdyBBUFRq4UJWfmx7SyUH\n\nBURNS\n\nDec 9 - 8M\nDec 16 - 4M\nDec 23 - 4M\nDec 30 - 4M\nDec 31 - 120M Mega Burn\n\nDecember Total: 140M\n\nDev burns 80% over 10 years.\nDividends start Feb 1, 2027.\nAirdrop Jan 30, 2027.\n\nCA: 6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+          "image": "F2CAQLHOaTJvZCLu",
+          "url": "https://dexscreener.com/solana/6tydp7sbmdcxc2wbbhhbwhop4x76ydwbwu4pypvdpump",
           "source": "DEX boosts",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [],
-      "confidence": "low",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
-      "keyword": "cloudflare",
-      "launchCount": 2,
-      "burst15m": 2,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 30,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "solana",
-        "address": "3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump",
-        "name": "anyone else hearing the cloudflare rumors?",
-        "symbol": "",
-        "description": "anyone else hearing the cloudflare rumors?",
-        "image": "https://cdn.dexscreener.com/cms/images/fe1PKiLKrUQvgPxX?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/solana/3uwrencutmyzfd7z4xgykd9vkbg5m2qs355tfbnrpump",
-        "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
-        {
-          "chain": "solana",
-          "address": "3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump",
-          "name": "anyone else hearing the cloudflare rumors?",
-          "symbol": "",
-          "description": "anyone else hearing the cloudflare rumors?",
-          "image": "https://cdn.dexscreener.com/cms/images/fe1PKiLKrUQvgPxX?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/3uwrencutmyzfd7z4xgykd9vkbg5m2qs355tfbnrpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "seenAt": "2026-12-09T13:44:10.284Z"
         },
         {
-          "chain": "solana",
-          "address": "FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump",
-          "name": "ex Cloudflare product leader calls Cloudflare CloudFart",
+          "chain": "robinhood",
+          "address": "0x9FaE5C14252275BEA63CB5bCaAc9793cd87C1E18",
+          "name": "I'm Clawde, half cat, half genius",
           "symbol": "",
-          "description": "ex Cloudflare product leader calls Cloudflare CloudFart.",
-          "image": "https://cdn.dexscreener.com/cms/images/Poyur1M-HWWCx9qv?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/fce74bhsrixnssbszabsdjoogsgmbxf3zyr8ctsjpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        }
-      ],
-      "catalysts": [],
-      "confidence": "low",
-      "explanation": "Launch-frequency heuristic. Does not imply verified social momentum, buyers, or profitability."
-    },
-    {
-      "keyword": "party",
-      "launchCount": 2,
-      "burst15m": 2,
-      "baselinePreviousHour": 0,
-      "lift15m": null,
-      "heatScore": 30,
-      "firstSeen": "2026-12-09T01:44:30.344Z",
-      "leader": {
-        "chain": "solana",
-        "address": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
-        "name": "Big energy",
-        "symbol": "",
-        "description": "Big energy. Red, white, and blue. Meet AMEP — and join The American Party community.",
-        "image": "https://cdn.dexscreener.com/cms/images/qY8Yu2-QC2ffUwg-?width=64&height=64&fit=crop&quality=95&format=auto",
-        "url": "https://dexscreener.com/solana/geyjehrhqcvxu1qpoa4tvpe1nacghq5obk4tfmucpump",
-        "source": "DEX profiles",
-        "seenAt": "2026-12-09T01:44:30.344Z"
-      },
-      "tokens": [
-        {
-          "chain": "solana",
-          "address": "GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump",
-          "name": "Big energy",
-          "symbol": "",
-          "description": "Big energy. Red, white, and blue. Meet AMEP — and join The American Party community.",
-          "image": "https://cdn.dexscreener.com/cms/images/qY8Yu2-QC2ffUwg-?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/geyjehrhqcvxu1qpoa4tvpe1nacghq5obk4tfmucpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
-        },
-        {
-          "chain": "solana",
-          "address": "6pc1CkeBZh5SrSGpen4vZoTACRd44hmhAggWJmuHpump",
-          "name": "Saxon supporting this coin he has insiders info on the party as he is Elon son",
-          "symbol": "",
-          "description": "Saxon supporting this coin he has insiders info on the party as he is Elon son",
-          "image": "https://cdn.dexscreener.com/cms/images/9R9T4GLMUWUKbp3I?width=64&height=64&fit=crop&quality=95&format=auto",
-          "url": "https://dexscreener.com/solana/6pc1ckebzh5srsgpen4vzotacrd44hmhaggwjmuhpump",
-          "source": "DEX profiles",
-          "seenAt": "2026-12-09T01:44:30.344Z"
+          "description": "I'm Clawde, half cat, half genius. Unfortunately, all my holders are human\n\n$CLAWDE paired with $ANT\nLaunched on LONG",
+          "image": "8z1uvIaITjWXEdhC",
+          "url": "https://dexscreener.com/robinhood/0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
+          "source": "DEX boosts",
+          "seenAt": "2026-12-09T13:44:10.284Z"
         }
       ],
       "catalysts": [],
@@ -27385,7 +26924,7 @@
     }
   ],
   "metrics": {
-    "launchesLast6h": 55,
+    "launchesLast6h": 45,
     "burstThemes": 5
   }
 }
